@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8869"
-	"mapversion" "1916"
+	"mapversion" "1918"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -89,7 +89,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "1916"
+	"mapversion" "1918"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -589457,7 +589457,7 @@ entity
 	"id" "110184"
 	"classname" "func_instance"
 	"angles" "0 0 0"
-	"file" "../Instances/starry_skybox.vmf"
+	"file" "instances/starry_skybox.vmf"
 	"origin" "2523 -62 -38"
 	editor
 	{
@@ -645702,8 +645702,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[588.468 15353.2 110.343]"
-		"look" "[1038.89 15407 59.4629]"
+		"position" "[1588.9 -1832.65 791.359]"
+		"look" "[1512.81 -1461.95 536.106]"
 	}
 }
 cordons
