@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8869"
-	"mapversion" "56"
+	"mapversion" "61"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -89,7 +89,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "56"
+	"mapversion" "61"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -153,27 +153,6 @@ world
 		editor
 		{
 			"color" "217 246 0"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
-	group
-	{
-		"id" "1278"
-		editor
-		{
-			"color" "179 224 0"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
-	group
-	{
-		"id" "1236"
-		editor
-		{
-			"color" "179 224 0"
-			"groupid" "1278"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -729,7 +708,6 @@ entity
 {
 	"id" "2431"
 	"classname" "env_cubemap"
-	"sides" ""
 	"origin" "0 -191.81 120"
 	editor
 	{
@@ -8426,7 +8404,29 @@ entity
 entity
 {
 	"id" "1801"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "128 -192 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "1766"
@@ -8540,7 +8540,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -8658,7 +8658,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -8776,7 +8776,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -8894,7 +8894,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -9012,14 +9012,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -9028,7 +9028,29 @@ entity
 entity
 {
 	"id" "1849"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "128 0 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "1850"
@@ -9142,7 +9164,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -9260,7 +9282,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -9378,7 +9400,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -9496,7 +9518,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -9614,14 +9636,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -9630,7 +9652,29 @@ entity
 entity
 {
 	"id" "1861"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "128 192 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "1862"
@@ -9744,7 +9788,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -9862,7 +9906,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -9980,7 +10024,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -10098,7 +10142,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -10216,14 +10260,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -10232,7 +10276,29 @@ entity
 entity
 {
 	"id" "1891"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "-128 0 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "1892"
@@ -10346,7 +10412,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -10464,7 +10530,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -10582,7 +10648,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -10700,7 +10766,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -10818,14 +10884,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -10834,7 +10900,29 @@ entity
 entity
 {
 	"id" "1897"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "-128 192 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "1898"
@@ -10948,7 +11036,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -11066,7 +11154,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -11184,7 +11272,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -11302,7 +11390,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -11420,14 +11508,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -11436,7 +11524,29 @@ entity
 entity
 {
 	"id" "1903"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "-128 -192 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "1904"
@@ -11550,7 +11660,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -11668,7 +11778,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -11786,7 +11896,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -11904,7 +12014,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -12022,14 +12132,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -12038,7 +12148,29 @@ entity
 entity
 {
 	"id" "1993"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "-128 -364 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "1994"
@@ -12152,7 +12284,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -12270,7 +12402,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -12388,7 +12520,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -12506,7 +12638,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -12624,14 +12756,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -12770,7 +12902,29 @@ entity
 entity
 {
 	"id" "2045"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "128 -364 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "2046"
@@ -12884,7 +13038,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -13002,7 +13156,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -13120,7 +13274,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -13238,7 +13392,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -13356,14 +13510,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -13502,7 +13656,29 @@ entity
 entity
 {
 	"id" "2129"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "-128 364 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "2130"
@@ -13616,7 +13792,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -13734,7 +13910,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -13852,7 +14028,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -13970,7 +14146,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -14088,14 +14264,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -14104,7 +14280,29 @@ entity
 entity
 {
 	"id" "2135"
-	"classname" "func_detail"
+	"classname" "func_detail_model"
+	"autocenter" "0"
+	"concave" "1"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"disp_nowarp" "0"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"mat_nonormal" "0"
+	"origin" "128 364 360"
+	"screenspacefade" "0"
+	"smoothangle" "45"
+	"smoothing" "1"
+	"snaptogrid" "0"
+	"solid" "6"
+	"surfaceprop" "wood"
+	"weldvertices" ".01"
 	solid
 	{
 		"id" "2136"
@@ -14218,7 +14416,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -14336,7 +14534,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -14454,7 +14652,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -14572,7 +14770,7 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -14690,14 +14888,14 @@ entity
 		}
 		editor
 		{
-			"color" "0 180 0"
+			"color" "220 30 220"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
 	}
 	editor
 	{
-		"color" "0 180 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 6500]"
@@ -16644,6 +16842,317 @@ entity
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 -12768]"
+	}
+}
+entity
+{
+	"id" "4238"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"disableshadows" "1"
+	"fademaxdist" "1000"
+	"fademindist" "925"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/aoc_objects/walllamp_02.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "232 1.19562 120"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -12268]"
+	}
+}
+entity
+{
+	"id" "4269"
+	"classname" "light"
+	"_constant_attn" "0"
+	"_distance" "200"
+	"_fifty_percent_distance" "135"
+	"_light" "240 164 79 200"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_linear_attn" ".6"
+	"_quadratic_attn" ".4"
+	"_zero_percent_distance" "200"
+	"spawnflags" "0"
+	"origin" "-160 0 136"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5500 -13768]"
+	}
+}
+entity
+{
+	"id" "4583"
+	"classname" "func_night_scale"
+	"origin" "0 0 272"
+	"scale" "0.5"
+	"trace" "0"
+	solid
+	{
+		"id" "4581"
+		side
+		{
+			"id" "1956"
+			"plane" "(-240 368 480) (240 368 480) (240 -368 480)"
+			vertices_plus
+			{
+				"v" "-240 368 480"
+				"v" "240 368 480"
+				"v" "240 -368 480"
+				"v" "-240 -368 480"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1955"
+			"plane" "(-240 -368 64) (240 -368 64) (240 368 64)"
+			vertices_plus
+			{
+				"v" "-240 -368 64"
+				"v" "240 -368 64"
+				"v" "240 368 64"
+				"v" "-240 368 64"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1954"
+			"plane" "(-240 368 480) (-240 -368 480) (-240 -368 64)"
+			vertices_plus
+			{
+				"v" "-240 368 480"
+				"v" "-240 -368 480"
+				"v" "-240 -368 64"
+				"v" "-240 368 64"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1953"
+			"plane" "(240 368 64) (240 -368 64) (240 -368 480)"
+			vertices_plus
+			{
+				"v" "240 368 64"
+				"v" "240 -368 64"
+				"v" "240 -368 480"
+				"v" "240 368 480"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1952"
+			"plane" "(240 368 480) (-240 368 480) (-240 368 64)"
+			vertices_plus
+			{
+				"v" "240 368 480"
+				"v" "-240 368 480"
+				"v" "-240 368 64"
+				"v" "240 368 64"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1951"
+			"plane" "(240 -368 64) (-240 -368 64) (-240 -368 480)"
+			vertices_plus
+			{
+				"v" "240 -368 64"
+				"v" "-240 -368 64"
+				"v" "-240 -368 480"
+				"v" "240 -368 480"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "4593"
+	"classname" "func_area_info"
+	"origin" "0 0 272"
+	"spawnflags" "4"
+	solid
+	{
+		"id" "4591"
+		side
+		{
+			"id" "1968"
+			"plane" "(-240 368 480) (240 368 480) (240 -368 480)"
+			vertices_plus
+			{
+				"v" "-240 368 480"
+				"v" "240 368 480"
+				"v" "240 -368 480"
+				"v" "-240 -368 480"
+			}
+			"material" "TOOLS/TOOLSAREAINFO"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1967"
+			"plane" "(-240 -368 64) (240 -368 64) (240 368 64)"
+			vertices_plus
+			{
+				"v" "-240 -368 64"
+				"v" "240 -368 64"
+				"v" "240 368 64"
+				"v" "-240 368 64"
+			}
+			"material" "TOOLS/TOOLSAREAINFO"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1966"
+			"plane" "(-240 368 480) (-240 -368 480) (-240 -368 64)"
+			vertices_plus
+			{
+				"v" "-240 368 480"
+				"v" "-240 -368 480"
+				"v" "-240 -368 64"
+				"v" "-240 368 64"
+			}
+			"material" "TOOLS/TOOLSAREAINFO"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1965"
+			"plane" "(240 368 64) (240 -368 64) (240 -368 480)"
+			vertices_plus
+			{
+				"v" "240 368 64"
+				"v" "240 -368 64"
+				"v" "240 -368 480"
+				"v" "240 368 480"
+			}
+			"material" "TOOLS/TOOLSAREAINFO"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1964"
+			"plane" "(240 368 480) (-240 368 480) (-240 368 64)"
+			vertices_plus
+			{
+				"v" "240 368 480"
+				"v" "-240 368 480"
+				"v" "-240 368 64"
+				"v" "240 368 64"
+			}
+			"material" "TOOLS/TOOLSAREAINFO"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1963"
+			"plane" "(240 -368 64) (-240 -368 64) (-240 -368 480)"
+			vertices_plus
+			{
+				"v" "240 -368 64"
+				"v" "-240 -368 64"
+				"v" "-240 -368 480"
+				"v" "240 -368 480"
+			}
+			"material" "TOOLS/TOOLSAREAINFO"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1500]"
 	}
 }
 cameras
