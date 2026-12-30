@@ -1,0 +1,6613 @@
+versioninfo
+{
+	"editorversion" "400"
+	"editorbuild" "8869"
+	"mapversion" "1"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "0"
+	"nGridSpacing" "1"
+}
+palette_plus
+{
+	"color0" "255 255 255"
+	"color1" "255 255 255"
+	"color2" "255 255 255"
+	"color3" "255 255 255"
+	"color4" "255 255 255"
+	"color5" "255 255 255"
+	"color6" "255 255 255"
+	"color7" "255 255 255"
+	"color8" "255 255 255"
+	"color9" "255 255 255"
+	"color10" "255 255 255"
+	"color11" "255 255 255"
+	"color12" "255 255 255"
+	"color13" "255 255 255"
+	"color14" "255 255 255"
+	"color15" "255 255 255"
+}
+colorcorrection_plus
+{
+	"name0" ""
+	"weight0" "1"
+	"name1" ""
+	"weight1" "1"
+	"name2" ""
+	"weight2" "1"
+	"name3" ""
+	"weight3" "1"
+}
+light_plus
+{
+	"samples_sun" "6"
+	"samples_ambient" "40"
+	"samples_vis" "256"
+	"texlight" ""
+	"incremental_delay" "0"
+	"bake_dist" "1024"
+	"radius_scale" "1"
+	"brightness_scale" "1"
+	"ao_scale" "0"
+	"bounced" "1"
+	"incremental" "1"
+	"supersample" "0"
+	"bleed_hack" "1"
+	"soften_cosine" "0"
+	"debug" "0"
+	"cubemap" "1"
+}
+postprocess_plus
+{
+	"enable" "1"
+	"copied_from_controller" "0"
+	"bloom_scale" "1"
+	"bloom_exponent" "2.5"
+	"bloom_saturation" "1"
+	"auto_exposure_min" "0.5"
+	"auto_exposure_max" "2"
+	"tonemap_percent_target" "60"
+	"tonemap_percent_bright_pixels" "2"
+	"tonemap_min_avg_luminance" "3"
+	"tonemap_rate" "1"
+	"vignette_enable" "0"
+	"vignette_start" "1"
+	"vignette_end" "2"
+	"vignette_blur" "0"
+}
+bgimages_plus
+{
+}
+world
+{
+	"id" "1"
+	"mapversion" "1"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maptype" "1"
+	"maxpropscreenwidth" "-1"
+	"nightskyname" "aoc_sky2"
+	"skyname" "sky_day01_01"
+}
+entity
+{
+	"id" "129"
+	"classname" "func_detail"
+	solid
+	{
+		"id" "130"
+		side
+		{
+			"id" "888"
+			"plane" "(-47.99 -100 150) (-49.99 -100 150) (-49.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-47.99 -100 150"
+				"v" "-49.99 -100 150"
+				"v" "-49.99 -90 150"
+				"v" "-47.99 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "887"
+			"plane" "(-49.99 -90 110.027) (-49.99 -90 150) (-49.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 110.027"
+				"v" "-49.99 -90 150"
+				"v" "-49.99 -100 150"
+				"v" "-49.99 -100 110.029"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "886"
+			"plane" "(-49.99 -100 110.027) (-49.99 -100 150) (-47.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-49.99 -100 110.027"
+				"v" "-49.99 -100 150"
+				"v" "-47.99 -100 150"
+				"v" "-47.99 -100 120.03"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "885"
+			"plane" "(-47.99 -90 120.027) (-47.99 -90 150) (-49.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-47.99 -90 120.027"
+				"v" "-47.99 -90 150"
+				"v" "-49.99 -90 150"
+				"v" "-49.99 -90 110.029"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "884"
+			"plane" "(-47.99 -100 120.027) (-47.99 -100 150) (-47.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-47.99 -100 120.027"
+				"v" "-47.99 -100 150"
+				"v" "-47.99 -90 150"
+				"v" "-47.99 -90 120.027"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "883"
+			"plane" "(-49.99 -90 110.035) (-49.99 -100 110.035) (-47.99 -100 120.035)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 110.035"
+				"v" "-49.99 -100 110.035"
+				"v" "-47.99 -100 120.035"
+				"v" "-47.99 -90 120.035"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.196121 -0 -0.98058 196.242] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "131"
+		side
+		{
+			"id" "894"
+			"plane" "(-42.99 -100 150) (-47.99 -100 150) (-47.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-42.99 -100 150"
+				"v" "-47.99 -100 150"
+				"v" "-47.99 -90 150"
+				"v" "-42.99 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "893"
+			"plane" "(-47.99 -100 120) (-47.99 -100 150) (-42.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-47.99 -100 120"
+				"v" "-47.99 -100 150"
+				"v" "-42.99 -100 150"
+				"v" "-42.99 -100 129"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "892"
+			"plane" "(-42.99 -90 129) (-42.99 -90 150) (-47.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-42.99 -90 129"
+				"v" "-42.99 -90 150"
+				"v" "-47.99 -90 150"
+				"v" "-47.99 -90 120"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "891"
+			"plane" "(-42.99 -100 129) (-42.99 -100 150) (-42.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-42.99 -100 129"
+				"v" "-42.99 -100 150"
+				"v" "-42.99 -90 150"
+				"v" "-42.99 -90 129"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "890"
+			"plane" "(-47.99 -90 120) (-47.99 -90 150) (-47.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-47.99 -90 120"
+				"v" "-47.99 -90 150"
+				"v" "-47.99 -100 150"
+				"v" "-47.99 -100 120"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "889"
+			"plane" "(-47.99 -100 120) (-42.99 -100 129) (-42.99 -90 129)"
+			vertices_plus
+			{
+				"v" "-47.99 -100 120"
+				"v" "-42.99 -100 129"
+				"v" "-42.99 -90 129"
+				"v" "-47.99 -90 120"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.485643 -0 -0.874157 89.5795] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "132"
+		side
+		{
+			"id" "900"
+			"plane" "(-34.99 -100 150) (-42.99 -100 150) (-42.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-34.99 -100 150"
+				"v" "-42.99 -100 150"
+				"v" "-42.99 -90 150"
+				"v" "-34.99 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "899"
+			"plane" "(-42.99 -100 129) (-42.99 -100 150) (-34.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-42.99 -100 129"
+				"v" "-42.99 -100 150"
+				"v" "-34.99 -100 150"
+				"v" "-34.99 -100 139"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "898"
+			"plane" "(-34.99 -90 139) (-34.99 -90 150) (-42.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-34.99 -90 139"
+				"v" "-34.99 -90 150"
+				"v" "-42.99 -90 150"
+				"v" "-42.99 -90 129"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "897"
+			"plane" "(-34.99 -100 139) (-34.99 -100 150) (-34.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-34.99 -100 139"
+				"v" "-34.99 -100 150"
+				"v" "-34.99 -90 150"
+				"v" "-34.99 -90 139"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "896"
+			"plane" "(-42.99 -90 129) (-42.99 -90 150) (-42.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-42.99 -90 129"
+				"v" "-42.99 -90 150"
+				"v" "-42.99 -100 150"
+				"v" "-42.99 -100 129"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "895"
+			"plane" "(-42.99 -100 129) (-34.99 -100 139) (-34.99 -90 139)"
+			vertices_plus
+			{
+				"v" "-42.99 -100 129"
+				"v" "-34.99 -100 139"
+				"v" "-34.99 -90 139"
+				"v" "-42.99 -90 129"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.624695 -0 -0.780869 17.5385] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "133"
+		side
+		{
+			"id" "906"
+			"plane" "(-24.99 -100 150) (-34.99 -100 150) (-34.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-24.99 -100 150"
+				"v" "-34.99 -100 150"
+				"v" "-34.99 -90 150"
+				"v" "-24.99 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "905"
+			"plane" "(-34.99 -100 139) (-34.99 -100 150) (-24.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-34.99 -100 139"
+				"v" "-34.99 -100 150"
+				"v" "-24.99 -100 150"
+				"v" "-24.99 -100 145"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "904"
+			"plane" "(-24.99 -90 145) (-24.99 -90 150) (-34.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-24.99 -90 145"
+				"v" "-24.99 -90 150"
+				"v" "-34.99 -90 150"
+				"v" "-34.99 -90 139"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "903"
+			"plane" "(-24.99 -100 145) (-24.99 -100 150) (-24.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-24.99 -100 145"
+				"v" "-24.99 -100 150"
+				"v" "-24.99 -90 150"
+				"v" "-24.99 -90 145"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "902"
+			"plane" "(-34.99 -90 139) (-34.99 -90 150) (-34.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-34.99 -90 139"
+				"v" "-34.99 -90 150"
+				"v" "-34.99 -100 150"
+				"v" "-34.99 -100 139"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "901"
+			"plane" "(-34.99 -100 139) (-24.99 -100 145) (-24.99 -90 145)"
+			vertices_plus
+			{
+				"v" "-34.99 -100 139"
+				"v" "-24.99 -100 145"
+				"v" "-24.99 -90 145"
+				"v" "-34.99 -90 139"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.857493 -0 -0.514495 348.846] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "134"
+		side
+		{
+			"id" "912"
+			"plane" "(-12.99 -100 150) (-24.99 -100 150) (-24.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-12.99 -100 150"
+				"v" "-24.99 -100 150"
+				"v" "-24.99 -90 150"
+				"v" "-12.99 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "911"
+			"plane" "(-24.99 -100 145) (-24.99 -100 150) (-12.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-24.99 -100 145"
+				"v" "-24.99 -100 150"
+				"v" "-12.99 -100 150"
+				"v" "-12.99 -100 148"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "910"
+			"plane" "(-12.99 -90 148) (-12.99 -90 150) (-24.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-12.99 -90 148"
+				"v" "-12.99 -90 150"
+				"v" "-24.99 -90 150"
+				"v" "-24.99 -90 145"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "909"
+			"plane" "(-12.99 -100 148) (-12.99 -100 150) (-12.99 -90 150)"
+			vertices_plus
+			{
+				"v" "-12.99 -100 148"
+				"v" "-12.99 -100 150"
+				"v" "-12.99 -90 150"
+				"v" "-12.99 -90 148"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "908"
+			"plane" "(-24.99 -90 145) (-24.99 -90 150) (-24.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-24.99 -90 145"
+				"v" "-24.99 -90 150"
+				"v" "-24.99 -100 150"
+				"v" "-24.99 -100 145"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "907"
+			"plane" "(-24.99 -100 145) (-12.99 -100 148) (-12.99 -90 148)"
+			vertices_plus
+			{
+				"v" "-24.99 -100 145"
+				"v" "-12.99 -100 148"
+				"v" "-12.99 -90 148"
+				"v" "-24.99 -90 145"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.970142 -0 -0.242536 179.857] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "135"
+		side
+		{
+			"id" "917"
+			"plane" "(0.0100098 -100 150) (-12.99 -100 150) (-12.99 -90 150)"
+			vertices_plus
+			{
+				"v" "0.0100098 -100 150"
+				"v" "-12.99 -100 150"
+				"v" "-12.99 -90 150"
+				"v" "0.0100098 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "916"
+			"plane" "(-12.99 -100 148) (-12.99 -100 150) (0.0100098 -100 150)"
+			vertices_plus
+			{
+				"v" "-12.99 -100 148"
+				"v" "-12.99 -100 150"
+				"v" "0.0100098 -100 150"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "915"
+			"plane" "(0.0100098 -90 150) (-12.99 -90 150) (-12.99 -90 148)"
+			vertices_plus
+			{
+				"v" "0.0100098 -90 150"
+				"v" "-12.99 -90 150"
+				"v" "-12.99 -90 148"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "914"
+			"plane" "(-12.99 -90 148) (-12.99 -90 150) (-12.99 -100 150)"
+			vertices_plus
+			{
+				"v" "-12.99 -90 148"
+				"v" "-12.99 -90 150"
+				"v" "-12.99 -100 150"
+				"v" "-12.99 -100 148"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "913"
+			"plane" "(-12.99 -100 148) (0.0100098 -100 150) (0.0100098 -90 150)"
+			vertices_plus
+			{
+				"v" "-12.99 -100 148"
+				"v" "0.0100098 -100 150"
+				"v" "0.0100098 -90 150"
+				"v" "-12.99 -90 148"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.988372 -0 -0.152057 125.337] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "136"
+		side
+		{
+			"id" "922"
+			"plane" "(13.01 -100 150) (0.0100098 -100 150) (0.0100098 -90 150)"
+			vertices_plus
+			{
+				"v" "13.01 -100 150"
+				"v" "0.0100098 -100 150"
+				"v" "0.0100098 -90 150"
+				"v" "13.01 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "921"
+			"plane" "(0.0100098 -100 150) (13.01 -100 150) (13.01 -100 148)"
+			vertices_plus
+			{
+				"v" "0.0100098 -100 150"
+				"v" "13.01 -100 150"
+				"v" "13.01 -100 148"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "920"
+			"plane" "(13.01 -90 148) (13.01 -90 150) (0.0100098 -90 150)"
+			vertices_plus
+			{
+				"v" "13.01 -90 148"
+				"v" "13.01 -90 150"
+				"v" "0.0100098 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "919"
+			"plane" "(13.01 -100 148) (13.01 -100 150) (13.01 -90 150)"
+			vertices_plus
+			{
+				"v" "13.01 -100 148"
+				"v" "13.01 -100 150"
+				"v" "13.01 -90 150"
+				"v" "13.01 -90 148"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "918"
+			"plane" "(0.0100098 -90 150) (0.0100098 -100 150) (13.01 -100 148)"
+			vertices_plus
+			{
+				"v" "0.0100098 -90 150"
+				"v" "0.0100098 -100 150"
+				"v" "13.01 -100 148"
+				"v" "13.01 -90 148"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.988372 -0 0.152057 -57.1341] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "137"
+		side
+		{
+			"id" "928"
+			"plane" "(25.01 -100 150) (13.01 -100 150) (13.01 -90 150)"
+			vertices_plus
+			{
+				"v" "25.01 -100 150"
+				"v" "13.01 -100 150"
+				"v" "13.01 -90 150"
+				"v" "25.01 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "927"
+			"plane" "(13.01 -100 148) (13.01 -100 150) (25.01 -100 150)"
+			vertices_plus
+			{
+				"v" "13.01 -100 148"
+				"v" "13.01 -100 150"
+				"v" "25.01 -100 150"
+				"v" "25.01 -100 145"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "926"
+			"plane" "(25.01 -90 145) (25.01 -90 150) (13.01 -90 150)"
+			vertices_plus
+			{
+				"v" "25.01 -90 145"
+				"v" "25.01 -90 150"
+				"v" "13.01 -90 150"
+				"v" "13.01 -90 148"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "925"
+			"plane" "(13.01 -90 148) (13.01 -90 150) (13.01 -100 150)"
+			vertices_plus
+			{
+				"v" "13.01 -90 148"
+				"v" "13.01 -90 150"
+				"v" "13.01 -100 150"
+				"v" "13.01 -100 148"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "924"
+			"plane" "(25.01 -100 145) (25.01 -100 150) (25.01 -90 150)"
+			vertices_plus
+			{
+				"v" "25.01 -100 145"
+				"v" "25.01 -100 150"
+				"v" "25.01 -90 150"
+				"v" "25.01 -90 145"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "923"
+			"plane" "(13.01 -100 148) (25.01 -100 145) (25.01 -90 145)"
+			vertices_plus
+			{
+				"v" "13.01 -100 148"
+				"v" "25.01 -100 145"
+				"v" "25.01 -90 145"
+				"v" "13.01 -90 148"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.970142 -0 0.242536 -111.635] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "138"
+		side
+		{
+			"id" "934"
+			"plane" "(35.01 -100 150) (25.01 -100 150) (25.01 -90 150)"
+			vertices_plus
+			{
+				"v" "35.01 -100 150"
+				"v" "25.01 -100 150"
+				"v" "25.01 -90 150"
+				"v" "35.01 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "933"
+			"plane" "(25.01 -100 145) (25.01 -100 150) (35.01 -100 150)"
+			vertices_plus
+			{
+				"v" "25.01 -100 145"
+				"v" "25.01 -100 150"
+				"v" "35.01 -100 150"
+				"v" "35.01 -100 139"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "932"
+			"plane" "(35.01 -90 139) (35.01 -90 150) (25.01 -90 150)"
+			vertices_plus
+			{
+				"v" "35.01 -90 139"
+				"v" "35.01 -90 150"
+				"v" "25.01 -90 150"
+				"v" "25.01 -90 145"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "931"
+			"plane" "(25.01 -90 145) (25.01 -90 150) (25.01 -100 150)"
+			vertices_plus
+			{
+				"v" "25.01 -90 145"
+				"v" "25.01 -90 150"
+				"v" "25.01 -100 150"
+				"v" "25.01 -100 145"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "930"
+			"plane" "(35.01 -100 139) (35.01 -100 150) (35.01 -90 150)"
+			vertices_plus
+			{
+				"v" "35.01 -100 139"
+				"v" "35.01 -100 150"
+				"v" "35.01 -90 150"
+				"v" "35.01 -90 139"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "929"
+			"plane" "(25.01 -100 145) (35.01 -100 139) (35.01 -90 139)"
+			vertices_plus
+			{
+				"v" "25.01 -100 145"
+				"v" "35.01 -100 139"
+				"v" "35.01 -90 139"
+				"v" "25.01 -90 145"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.857493 -0 0.514496 -280.652] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "139"
+		side
+		{
+			"id" "940"
+			"plane" "(43.01 -100 150) (35.01 -100 150) (35.01 -90 150)"
+			vertices_plus
+			{
+				"v" "43.01 -100 150"
+				"v" "35.01 -100 150"
+				"v" "35.01 -90 150"
+				"v" "43.01 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "939"
+			"plane" "(35.01 -100 139) (35.01 -100 150) (43.01 -100 150)"
+			vertices_plus
+			{
+				"v" "35.01 -100 139"
+				"v" "35.01 -100 150"
+				"v" "43.01 -100 150"
+				"v" "43.01 -100 129"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "938"
+			"plane" "(43.01 -90 129) (43.01 -90 150) (35.01 -90 150)"
+			vertices_plus
+			{
+				"v" "43.01 -90 129"
+				"v" "43.01 -90 150"
+				"v" "35.01 -90 150"
+				"v" "35.01 -90 139"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "937"
+			"plane" "(35.01 -90 139) (35.01 -90 150) (35.01 -100 150)"
+			vertices_plus
+			{
+				"v" "35.01 -90 139"
+				"v" "35.01 -90 150"
+				"v" "35.01 -100 150"
+				"v" "35.01 -100 139"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "936"
+			"plane" "(43.01 -100 129) (43.01 -100 150) (43.01 -90 150)"
+			vertices_plus
+			{
+				"v" "43.01 -100 129"
+				"v" "43.01 -100 150"
+				"v" "43.01 -90 150"
+				"v" "43.01 -90 129"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "935"
+			"plane" "(43.01 -90 129) (35.01 -90 139) (35.01 -100 139)"
+			vertices_plus
+			{
+				"v" "43.01 -90 129"
+				"v" "35.01 -90 139"
+				"v" "35.01 -100 139"
+				"v" "43.01 -100 129"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.624695 -0 0.780869 -461.354] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "140"
+		side
+		{
+			"id" "946"
+			"plane" "(48.01 -100 150) (43.01 -100 150) (43.01 -90 150)"
+			vertices_plus
+			{
+				"v" "48.01 -100 150"
+				"v" "43.01 -100 150"
+				"v" "43.01 -90 150"
+				"v" "48.01 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "945"
+			"plane" "(43.01 -100 129) (43.01 -100 150) (48.01 -100 150)"
+			vertices_plus
+			{
+				"v" "43.01 -100 129"
+				"v" "43.01 -100 150"
+				"v" "48.01 -100 150"
+				"v" "48.01 -100 120"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "944"
+			"plane" "(48.01 -90 120) (48.01 -90 150) (43.01 -90 150)"
+			vertices_plus
+			{
+				"v" "48.01 -90 120"
+				"v" "48.01 -90 150"
+				"v" "43.01 -90 150"
+				"v" "43.01 -90 129"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "943"
+			"plane" "(43.01 -90 129) (43.01 -90 150) (43.01 -100 150)"
+			vertices_plus
+			{
+				"v" "43.01 -90 129"
+				"v" "43.01 -90 150"
+				"v" "43.01 -100 150"
+				"v" "43.01 -100 129"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "942"
+			"plane" "(48.01 -100 120) (48.01 -100 150) (48.01 -90 150)"
+			vertices_plus
+			{
+				"v" "48.01 -100 120"
+				"v" "48.01 -100 150"
+				"v" "48.01 -90 150"
+				"v" "48.01 -90 120"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "941"
+			"plane" "(48.01 -90 120) (43.01 -90 129) (43.01 -100 129)"
+			vertices_plus
+			{
+				"v" "48.01 -90 120"
+				"v" "43.01 -90 129"
+				"v" "43.01 -100 129"
+				"v" "48.01 -100 120"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.485643 -0 0.874157 -21.418] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "141"
+		side
+		{
+			"id" "952"
+			"plane" "(50.01 -90 150) (50.01 -100 150) (48.01 -100 150)"
+			vertices_plus
+			{
+				"v" "50.01 -90 150"
+				"v" "50.01 -100 150"
+				"v" "48.01 -100 150"
+				"v" "48.01 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[-0 1 0 -11.9668] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "951"
+			"plane" "(50.01 -100 109.977) (50.01 -100 150) (50.01 -90 150)"
+			vertices_plus
+			{
+				"v" "50.01 -100 109.977"
+				"v" "50.01 -100 150"
+				"v" "50.01 -90 150"
+				"v" "50.01 -90 109.977"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "950"
+			"plane" "(48.01 -100 119.98) (48.01 -100 150) (50.01 -100 150)"
+			vertices_plus
+			{
+				"v" "48.01 -100 119.98"
+				"v" "48.01 -100 150"
+				"v" "50.01 -100 150"
+				"v" "50.01 -100 109.977"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[1 0 0 54.8285] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "949"
+			"plane" "(50.01 -90 109.977) (50.01 -90 150) (48.01 -90 150)"
+			vertices_plus
+			{
+				"v" "50.01 -90 109.977"
+				"v" "50.01 -90 150"
+				"v" "48.01 -90 150"
+				"v" "48.01 -90 119.977"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -25.4678] 0.25"
+			"vaxis" "[0 0 -1 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "948"
+			"plane" "(48.01 -90 119.98) (48.01 -90 150) (48.01 -100 150)"
+			vertices_plus
+			{
+				"v" "48.01 -90 119.98"
+				"v" "48.01 -90 150"
+				"v" "48.01 -100 150"
+				"v" "48.01 -100 119.977"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 11.9668] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "947"
+			"plane" "(50.01 -100 109.975) (50.01 -90 109.975) (48.01 -90 119.975)"
+			vertices_plus
+			{
+				"v" "50.01 -100 109.975"
+				"v" "50.01 -90 109.975"
+				"v" "48.01 -90 119.975"
+				"v" "48.01 -100 119.975"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-0.196116 -0 0.980581 -128.099] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 150 251"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "0 150 251"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[500 2000]"
+	}
+}
+entity
+{
+	"id" "142"
+	"classname" "func_detail"
+	solid
+	{
+		"id" "143"
+		side
+		{
+			"id" "958"
+			"plane" "(-99.99 48 240) (-99.99 50 240) (-89.99 50 240)"
+			vertices_plus
+			{
+				"v" "-99.99 48 240"
+				"v" "-99.99 50 240"
+				"v" "-89.99 50 240"
+				"v" "-89.99 48 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "957"
+			"plane" "(-89.99 50 200.031) (-89.99 50 240) (-99.99 50 240)"
+			vertices_plus
+			{
+				"v" "-89.99 50 200.031"
+				"v" "-89.99 50 240"
+				"v" "-99.99 50 240"
+				"v" "-99.99 50 200.029"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "956"
+			"plane" "(-99.99 50 200.051) (-99.99 50 240) (-99.99 48 240)"
+			vertices_plus
+			{
+				"v" "-99.99 50 200.051"
+				"v" "-99.99 50 240"
+				"v" "-99.99 48 240"
+				"v" "-99.99 48 210.031"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "955"
+			"plane" "(-89.99 48 210.035) (-89.99 48 240) (-89.99 50 240)"
+			vertices_plus
+			{
+				"v" "-89.99 48 210.035"
+				"v" "-89.99 48 240"
+				"v" "-89.99 50 240"
+				"v" "-89.99 50 200.029"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "954"
+			"plane" "(-99.99 48 210.023) (-99.99 48 240) (-89.99 48 240)"
+			vertices_plus
+			{
+				"v" "-99.99 48 210.023"
+				"v" "-99.99 48 240"
+				"v" "-89.99 48 240"
+				"v" "-89.99 48 210.026"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "953"
+			"plane" "(-89.99 50 200.041) (-99.99 50 200.041) (-99.99 48 210.041)"
+			vertices_plus
+			{
+				"v" "-89.99 50 200.041"
+				"v" "-99.99 50 200.041"
+				"v" "-99.99 48 210.041"
+				"v" "-89.99 48 210.041"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.19612 0.98058 -480.808] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "144"
+		side
+		{
+			"id" "964"
+			"plane" "(-89.99 48 240) (-89.99 43 240) (-99.99 43 240)"
+			vertices_plus
+			{
+				"v" "-89.99 48 240"
+				"v" "-89.99 43 240"
+				"v" "-99.99 43 240"
+				"v" "-99.99 48 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "963"
+			"plane" "(-99.99 48 210) (-99.99 48 240) (-99.99 43 240)"
+			vertices_plus
+			{
+				"v" "-99.99 48 210"
+				"v" "-99.99 48 240"
+				"v" "-99.99 43 240"
+				"v" "-99.99 43 219"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "962"
+			"plane" "(-89.99 43 219) (-89.99 43 240) (-89.99 48 240)"
+			vertices_plus
+			{
+				"v" "-89.99 43 219"
+				"v" "-89.99 43 240"
+				"v" "-89.99 48 240"
+				"v" "-89.99 48 210"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "961"
+			"plane" "(-99.99 43 219) (-99.99 43 240) (-89.99 43 240)"
+			vertices_plus
+			{
+				"v" "-99.99 43 219"
+				"v" "-99.99 43 240"
+				"v" "-89.99 43 240"
+				"v" "-89.99 43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "960"
+			"plane" "(-89.99 48 210) (-89.99 48 240) (-99.99 48 240)"
+			vertices_plus
+			{
+				"v" "-89.99 48 210"
+				"v" "-89.99 48 240"
+				"v" "-99.99 48 240"
+				"v" "-99.99 48 210"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "959"
+			"plane" "(-99.99 48 210) (-99.99 43 219) (-89.99 43 219)"
+			vertices_plus
+			{
+				"v" "-99.99 48 210"
+				"v" "-99.99 43 219"
+				"v" "-89.99 43 219"
+				"v" "-89.99 48 210"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.485642 0.874157 -335.836] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "145"
+		side
+		{
+			"id" "970"
+			"plane" "(-89.99 43 240) (-89.99 35 240) (-99.99 35 240)"
+			vertices_plus
+			{
+				"v" "-89.99 43 240"
+				"v" "-89.99 35 240"
+				"v" "-99.99 35 240"
+				"v" "-99.99 43 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "969"
+			"plane" "(-99.99 43 219) (-99.99 43 240) (-99.99 35 240)"
+			vertices_plus
+			{
+				"v" "-99.99 43 219"
+				"v" "-99.99 43 240"
+				"v" "-99.99 35 240"
+				"v" "-99.99 35 229"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "968"
+			"plane" "(-89.99 35 229) (-89.99 35 240) (-89.99 43 240)"
+			vertices_plus
+			{
+				"v" "-89.99 35 229"
+				"v" "-89.99 35 240"
+				"v" "-89.99 43 240"
+				"v" "-89.99 43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "967"
+			"plane" "(-99.99 35 229) (-99.99 35 240) (-89.99 35 240)"
+			vertices_plus
+			{
+				"v" "-99.99 35 229"
+				"v" "-99.99 35 240"
+				"v" "-89.99 35 240"
+				"v" "-89.99 35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "966"
+			"plane" "(-89.99 43 219) (-89.99 43 240) (-99.99 43 240)"
+			vertices_plus
+			{
+				"v" "-89.99 43 219"
+				"v" "-89.99 43 240"
+				"v" "-99.99 43 240"
+				"v" "-99.99 43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "965"
+			"plane" "(-99.99 43 219) (-99.99 35 229) (-89.99 35 229)"
+			vertices_plus
+			{
+				"v" "-99.99 43 219"
+				"v" "-99.99 35 229"
+				"v" "-89.99 35 229"
+				"v" "-89.99 43 219"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.624695 0.780869 -230.189] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "146"
+		side
+		{
+			"id" "976"
+			"plane" "(-89.99 35 240) (-89.99 25 240) (-99.99 25 240)"
+			vertices_plus
+			{
+				"v" "-89.99 35 240"
+				"v" "-89.99 25 240"
+				"v" "-99.99 25 240"
+				"v" "-99.99 35 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "975"
+			"plane" "(-99.99 35 229) (-99.99 35 240) (-99.99 25 240)"
+			vertices_plus
+			{
+				"v" "-99.99 35 229"
+				"v" "-99.99 35 240"
+				"v" "-99.99 25 240"
+				"v" "-99.99 25 235"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "974"
+			"plane" "(-89.99 25 235) (-89.99 25 240) (-89.99 35 240)"
+			vertices_plus
+			{
+				"v" "-89.99 25 235"
+				"v" "-89.99 25 240"
+				"v" "-89.99 35 240"
+				"v" "-89.99 35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "973"
+			"plane" "(-99.99 25 235) (-99.99 25 240) (-89.99 25 240)"
+			vertices_plus
+			{
+				"v" "-99.99 25 235"
+				"v" "-99.99 25 240"
+				"v" "-89.99 25 240"
+				"v" "-89.99 25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "972"
+			"plane" "(-89.99 35 229) (-89.99 35 240) (-99.99 35 240)"
+			vertices_plus
+			{
+				"v" "-89.99 35 229"
+				"v" "-89.99 35 240"
+				"v" "-99.99 35 240"
+				"v" "-99.99 35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "971"
+			"plane" "(-99.99 35 229) (-99.99 25 235) (-89.99 25 235)"
+			vertices_plus
+			{
+				"v" "-99.99 35 229"
+				"v" "-99.99 25 235"
+				"v" "-89.99 25 235"
+				"v" "-89.99 35 229"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.857493 0.514496 -465.611] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "147"
+		side
+		{
+			"id" "982"
+			"plane" "(-89.99 25 240) (-89.99 13 240) (-99.99 13 240)"
+			vertices_plus
+			{
+				"v" "-89.99 25 240"
+				"v" "-89.99 13 240"
+				"v" "-99.99 13 240"
+				"v" "-99.99 25 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "981"
+			"plane" "(-99.99 25 235) (-99.99 25 240) (-99.99 13 240)"
+			vertices_plus
+			{
+				"v" "-99.99 25 235"
+				"v" "-99.99 25 240"
+				"v" "-99.99 13 240"
+				"v" "-99.99 13 238"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "980"
+			"plane" "(-89.99 13 238) (-89.99 13 240) (-89.99 25 240)"
+			vertices_plus
+			{
+				"v" "-89.99 13 238"
+				"v" "-89.99 13 240"
+				"v" "-89.99 25 240"
+				"v" "-89.99 25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "979"
+			"plane" "(-99.99 13 238) (-99.99 13 240) (-89.99 13 240)"
+			vertices_plus
+			{
+				"v" "-99.99 13 238"
+				"v" "-99.99 13 240"
+				"v" "-89.99 13 240"
+				"v" "-89.99 13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "978"
+			"plane" "(-89.99 25 235) (-89.99 25 240) (-99.99 25 240)"
+			vertices_plus
+			{
+				"v" "-89.99 25 235"
+				"v" "-89.99 25 240"
+				"v" "-99.99 25 240"
+				"v" "-99.99 25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "977"
+			"plane" "(-99.99 25 235) (-99.99 13 238) (-89.99 13 238)"
+			vertices_plus
+			{
+				"v" "-99.99 25 235"
+				"v" "-99.99 13 238"
+				"v" "-89.99 13 238"
+				"v" "-89.99 25 235"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.970142 0.242536 -198.717] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "148"
+		side
+		{
+			"id" "987"
+			"plane" "(-89.99 13 240) (-89.99 0 240) (-99.99 0 240)"
+			vertices_plus
+			{
+				"v" "-89.99 13 240"
+				"v" "-89.99 0 240"
+				"v" "-99.99 0 240"
+				"v" "-99.99 13 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "986"
+			"plane" "(-99.99 13 238) (-99.99 13 240) (-99.99 0 240)"
+			vertices_plus
+			{
+				"v" "-99.99 13 238"
+				"v" "-99.99 13 240"
+				"v" "-99.99 0 240"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "985"
+			"plane" "(-89.99 0 240) (-89.99 13 240) (-89.99 13 238)"
+			vertices_plus
+			{
+				"v" "-89.99 0 240"
+				"v" "-89.99 13 240"
+				"v" "-89.99 13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "984"
+			"plane" "(-89.99 13 238) (-89.99 13 240) (-99.99 13 240)"
+			vertices_plus
+			{
+				"v" "-89.99 13 238"
+				"v" "-89.99 13 240"
+				"v" "-99.99 13 240"
+				"v" "-99.99 13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "983"
+			"plane" "(-99.99 13 238) (-99.99 0 240) (-89.99 0 240)"
+			vertices_plus
+			{
+				"v" "-99.99 13 238"
+				"v" "-99.99 0 240"
+				"v" "-89.99 0 240"
+				"v" "-89.99 13 238"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.988372 0.152057 -111.619] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "149"
+		side
+		{
+			"id" "992"
+			"plane" "(-89.99 0 240) (-89.99 -13 240) (-99.99 -13 240)"
+			vertices_plus
+			{
+				"v" "-89.99 0 240"
+				"v" "-89.99 -13 240"
+				"v" "-99.99 -13 240"
+				"v" "-99.99 0 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "991"
+			"plane" "(-99.99 0 240) (-99.99 -13 240) (-99.99 -13 238)"
+			vertices_plus
+			{
+				"v" "-99.99 0 240"
+				"v" "-99.99 -13 240"
+				"v" "-99.99 -13 238"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "990"
+			"plane" "(-89.99 -13 238) (-89.99 -13 240) (-89.99 0 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -13 238"
+				"v" "-89.99 -13 240"
+				"v" "-89.99 0 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "989"
+			"plane" "(-99.99 -13 238) (-99.99 -13 240) (-89.99 -13 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -13 238"
+				"v" "-99.99 -13 240"
+				"v" "-89.99 -13 240"
+				"v" "-89.99 -13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "988"
+			"plane" "(-89.99 -13 238) (-89.99 0 240) (-99.99 0 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -13 238"
+				"v" "-89.99 0 240"
+				"v" "-99.99 0 240"
+				"v" "-99.99 -13 238"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.988372 -0.152055 180.323] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "150"
+		side
+		{
+			"id" "998"
+			"plane" "(-89.99 -13 240) (-89.99 -25 240) (-99.99 -25 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -13 240"
+				"v" "-89.99 -25 240"
+				"v" "-99.99 -25 240"
+				"v" "-99.99 -13 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "997"
+			"plane" "(-99.99 -13 238) (-99.99 -13 240) (-99.99 -25 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -13 238"
+				"v" "-99.99 -13 240"
+				"v" "-99.99 -25 240"
+				"v" "-99.99 -25 235"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "996"
+			"plane" "(-89.99 -25 235) (-89.99 -25 240) (-89.99 -13 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -25 235"
+				"v" "-89.99 -25 240"
+				"v" "-89.99 -13 240"
+				"v" "-89.99 -13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "995"
+			"plane" "(-89.99 -13 238) (-89.99 -13 240) (-99.99 -13 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -13 238"
+				"v" "-89.99 -13 240"
+				"v" "-99.99 -13 240"
+				"v" "-99.99 -13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "994"
+			"plane" "(-99.99 -25 235) (-99.99 -25 240) (-89.99 -25 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -25 235"
+				"v" "-99.99 -25 240"
+				"v" "-89.99 -25 240"
+				"v" "-89.99 -25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "993"
+			"plane" "(-89.99 -25 235) (-89.99 -13 238) (-99.99 -13 238)"
+			vertices_plus
+			{
+				"v" "-89.99 -25 235"
+				"v" "-89.99 -13 238"
+				"v" "-99.99 -13 238"
+				"v" "-99.99 -25 235"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.970143 -0.242535 267.415] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "151"
+		side
+		{
+			"id" "1004"
+			"plane" "(-89.99 -25 240) (-89.99 -35 240) (-99.99 -35 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -25 240"
+				"v" "-89.99 -35 240"
+				"v" "-99.99 -35 240"
+				"v" "-99.99 -25 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1003"
+			"plane" "(-99.99 -25 235) (-99.99 -25 240) (-99.99 -35 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -25 235"
+				"v" "-99.99 -25 240"
+				"v" "-99.99 -35 240"
+				"v" "-99.99 -35 229"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1002"
+			"plane" "(-89.99 -35 229) (-89.99 -35 240) (-89.99 -25 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -35 229"
+				"v" "-89.99 -35 240"
+				"v" "-89.99 -25 240"
+				"v" "-89.99 -25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1001"
+			"plane" "(-89.99 -25 235) (-89.99 -25 240) (-99.99 -25 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -25 235"
+				"v" "-89.99 -25 240"
+				"v" "-99.99 -25 240"
+				"v" "-99.99 -25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1000"
+			"plane" "(-99.99 -35 229) (-99.99 -35 240) (-89.99 -35 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -35 229"
+				"v" "-99.99 -35 240"
+				"v" "-89.99 -35 240"
+				"v" "-89.99 -35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "999"
+			"plane" "(-89.99 -35 229) (-89.99 -25 235) (-99.99 -25 235)"
+			vertices_plus
+			{
+				"v" "-89.99 -35 229"
+				"v" "-89.99 -25 235"
+				"v" "-99.99 -25 235"
+				"v" "-99.99 -35 229"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.857493 -0.514495 22.3141] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "152"
+		side
+		{
+			"id" "1010"
+			"plane" "(-89.99 -35 240) (-89.99 -43 240) (-99.99 -43 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -35 240"
+				"v" "-89.99 -43 240"
+				"v" "-99.99 -43 240"
+				"v" "-99.99 -35 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1009"
+			"plane" "(-99.99 -35 229) (-99.99 -35 240) (-99.99 -43 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -35 229"
+				"v" "-99.99 -35 240"
+				"v" "-99.99 -43 240"
+				"v" "-99.99 -43 219"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1008"
+			"plane" "(-89.99 -43 219) (-89.99 -43 240) (-89.99 -35 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -43 219"
+				"v" "-89.99 -43 240"
+				"v" "-89.99 -35 240"
+				"v" "-89.99 -35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1007"
+			"plane" "(-89.99 -35 229) (-89.99 -35 240) (-99.99 -35 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -35 229"
+				"v" "-89.99 -35 240"
+				"v" "-99.99 -35 240"
+				"v" "-99.99 -35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1006"
+			"plane" "(-99.99 -43 219) (-99.99 -43 240) (-89.99 -43 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -43 219"
+				"v" "-99.99 -43 240"
+				"v" "-89.99 -43 240"
+				"v" "-89.99 -43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1005"
+			"plane" "(-89.99 -43 219) (-89.99 -35 229) (-99.99 -35 229)"
+			vertices_plus
+			{
+				"v" "-89.99 -43 219"
+				"v" "-89.99 -35 229"
+				"v" "-99.99 -35 229"
+				"v" "-99.99 -43 219"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.624696 -0.780868 298.923] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "153"
+		side
+		{
+			"id" "1016"
+			"plane" "(-89.99 -43 240) (-89.99 -48 240) (-99.99 -48 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -43 240"
+				"v" "-89.99 -48 240"
+				"v" "-99.99 -48 240"
+				"v" "-99.99 -43 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1015"
+			"plane" "(-99.99 -43 219) (-99.99 -43 240) (-99.99 -48 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -43 219"
+				"v" "-99.99 -43 240"
+				"v" "-99.99 -48 240"
+				"v" "-99.99 -48 210"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1014"
+			"plane" "(-89.99 -48 210) (-89.99 -48 240) (-89.99 -43 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -48 210"
+				"v" "-89.99 -48 240"
+				"v" "-89.99 -43 240"
+				"v" "-89.99 -43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1013"
+			"plane" "(-89.99 -43 219) (-89.99 -43 240) (-99.99 -43 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -43 219"
+				"v" "-89.99 -43 240"
+				"v" "-99.99 -43 240"
+				"v" "-99.99 -43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1012"
+			"plane" "(-99.99 -48 210) (-99.99 -48 240) (-89.99 -48 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -48 210"
+				"v" "-99.99 -48 240"
+				"v" "-89.99 -48 240"
+				"v" "-89.99 -48 210"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1011"
+			"plane" "(-89.99 -48 210) (-89.99 -43 219) (-99.99 -43 219)"
+			vertices_plus
+			{
+				"v" "-89.99 -48 210"
+				"v" "-89.99 -43 219"
+				"v" "-99.99 -43 219"
+				"v" "-99.99 -48 210"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.485643 -0.874157 404.556] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "154"
+		side
+		{
+			"id" "1022"
+			"plane" "(-89.99 -48 240) (-89.99 -50 240) (-99.99 -50 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -48 240"
+				"v" "-89.99 -50 240"
+				"v" "-99.99 -50 240"
+				"v" "-99.99 -48 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 51.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1021"
+			"plane" "(-99.99 -50 199.977) (-99.99 -50 240) (-89.99 -50 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -50 199.977"
+				"v" "-99.99 -50 240"
+				"v" "-89.99 -50 240"
+				"v" "-89.99 -50 199.977"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1020"
+			"plane" "(-99.99 -48 209.973) (-99.99 -48 240) (-99.99 -50 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -48 209.973"
+				"v" "-99.99 -48 240"
+				"v" "-99.99 -50 240"
+				"v" "-99.99 -50 199.977"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1019"
+			"plane" "(-89.99 -50 199.977) (-89.99 -50 240) (-89.99 -48 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -50 199.977"
+				"v" "-89.99 -50 240"
+				"v" "-89.99 -48 240"
+				"v" "-89.99 -48 209.976"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1018"
+			"plane" "(-89.99 -48 209.973) (-89.99 -48 240) (-99.99 -48 240)"
+			vertices_plus
+			{
+				"v" "-89.99 -48 209.973"
+				"v" "-89.99 -48 240"
+				"v" "-99.99 -48 240"
+				"v" "-99.99 -48 209.976"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -51.9521] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1017"
+			"plane" "(-99.99 -50 199.967) (-89.99 -50 199.967) (-89.99 -48 209.967)"
+			vertices_plus
+			{
+				"v" "-99.99 -50 199.967"
+				"v" "-89.99 -50 199.967"
+				"v" "-89.99 -48 209.967"
+				"v" "-99.99 -48 209.967"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.196117 -0.980581 37.556] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 244 105"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "0 244 105"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[500 2000]"
+	}
+}
+entity
+{
+	"id" "155"
+	"classname" "func_detail"
+	solid
+	{
+		"id" "156"
+		side
+		{
+			"id" "1028"
+			"plane" "(90.01 48 240) (90.01 50 240) (100.01 50 240)"
+			vertices_plus
+			{
+				"v" "90.01 48 240"
+				"v" "90.01 50 240"
+				"v" "100.01 50 240"
+				"v" "100.01 48 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1027"
+			"plane" "(100.01 50 200.031) (100.01 50 240) (90.01 50 240)"
+			vertices_plus
+			{
+				"v" "100.01 50 200.031"
+				"v" "100.01 50 240"
+				"v" "90.01 50 240"
+				"v" "90.01 50 200.029"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1026"
+			"plane" "(90.01 50 200.051) (90.01 50 240) (90.01 48 240)"
+			vertices_plus
+			{
+				"v" "90.01 50 200.051"
+				"v" "90.01 50 240"
+				"v" "90.01 48 240"
+				"v" "90.01 48 210.031"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1025"
+			"plane" "(100.01 48 210.035) (100.01 48 240) (100.01 50 240)"
+			vertices_plus
+			{
+				"v" "100.01 48 210.035"
+				"v" "100.01 48 240"
+				"v" "100.01 50 240"
+				"v" "100.01 50 200.029"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1024"
+			"plane" "(90.01 48 210.023) (90.01 48 240) (100.01 48 240)"
+			vertices_plus
+			{
+				"v" "90.01 48 210.023"
+				"v" "90.01 48 240"
+				"v" "100.01 48 240"
+				"v" "100.01 48 210.026"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1023"
+			"plane" "(100.01 50 200.041) (90.01 50 200.041) (90.01 48 210.041)"
+			vertices_plus
+			{
+				"v" "100.01 50 200.041"
+				"v" "90.01 50 200.041"
+				"v" "90.01 48 210.041"
+				"v" "100.01 48 210.041"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.196121 0.980579 -8.80825] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "157"
+		side
+		{
+			"id" "1034"
+			"plane" "(100.01 48 240) (100.01 43 240) (90.01 43 240)"
+			vertices_plus
+			{
+				"v" "100.01 48 240"
+				"v" "100.01 43 240"
+				"v" "90.01 43 240"
+				"v" "90.01 48 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1033"
+			"plane" "(90.01 48 210) (90.01 48 240) (90.01 43 240)"
+			vertices_plus
+			{
+				"v" "90.01 48 210"
+				"v" "90.01 48 240"
+				"v" "90.01 43 240"
+				"v" "90.01 43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1032"
+			"plane" "(100.01 43 219) (100.01 43 240) (100.01 48 240)"
+			vertices_plus
+			{
+				"v" "100.01 43 219"
+				"v" "100.01 43 240"
+				"v" "100.01 48 240"
+				"v" "100.01 48 210"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1031"
+			"plane" "(90.01 43 219) (90.01 43 240) (100.01 43 240)"
+			vertices_plus
+			{
+				"v" "90.01 43 219"
+				"v" "90.01 43 240"
+				"v" "100.01 43 240"
+				"v" "100.01 43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1030"
+			"plane" "(100.01 48 210) (100.01 48 240) (90.01 48 240)"
+			vertices_plus
+			{
+				"v" "100.01 48 210"
+				"v" "100.01 48 240"
+				"v" "90.01 48 240"
+				"v" "90.01 48 210"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1029"
+			"plane" "(90.01 48 210) (90.01 43 219) (100.01 43 219)"
+			vertices_plus
+			{
+				"v" "90.01 48 210"
+				"v" "90.01 43 219"
+				"v" "100.01 43 219"
+				"v" "100.01 48 210"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.485643 0.874157 -375.837] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "158"
+		side
+		{
+			"id" "1040"
+			"plane" "(100.01 43 240) (100.01 35 240) (90.01 35 240)"
+			vertices_plus
+			{
+				"v" "100.01 43 240"
+				"v" "100.01 35 240"
+				"v" "90.01 35 240"
+				"v" "90.01 43 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1039"
+			"plane" "(90.01 43 219) (90.01 43 240) (90.01 35 240)"
+			vertices_plus
+			{
+				"v" "90.01 43 219"
+				"v" "90.01 43 240"
+				"v" "90.01 35 240"
+				"v" "90.01 35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1038"
+			"plane" "(100.01 35 229) (100.01 35 240) (100.01 43 240)"
+			vertices_plus
+			{
+				"v" "100.01 35 229"
+				"v" "100.01 35 240"
+				"v" "100.01 43 240"
+				"v" "100.01 43 219"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1037"
+			"plane" "(90.01 35 229) (90.01 35 240) (100.01 35 240)"
+			vertices_plus
+			{
+				"v" "90.01 35 229"
+				"v" "90.01 35 240"
+				"v" "100.01 35 240"
+				"v" "100.01 35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1036"
+			"plane" "(100.01 43 219) (100.01 43 240) (90.01 43 240)"
+			vertices_plus
+			{
+				"v" "100.01 43 219"
+				"v" "100.01 43 240"
+				"v" "90.01 43 240"
+				"v" "90.01 43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1035"
+			"plane" "(90.01 43 219) (90.01 35 229) (100.01 35 229)"
+			vertices_plus
+			{
+				"v" "90.01 43 219"
+				"v" "90.01 35 229"
+				"v" "100.01 35 229"
+				"v" "100.01 43 219"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.624695 0.780869 -270.193] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "159"
+		side
+		{
+			"id" "1046"
+			"plane" "(100.01 35 240) (100.01 25 240) (90.01 25 240)"
+			vertices_plus
+			{
+				"v" "100.01 35 240"
+				"v" "100.01 25 240"
+				"v" "90.01 25 240"
+				"v" "90.01 35 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1045"
+			"plane" "(90.01 35 229) (90.01 35 240) (90.01 25 240)"
+			vertices_plus
+			{
+				"v" "90.01 35 229"
+				"v" "90.01 35 240"
+				"v" "90.01 25 240"
+				"v" "90.01 25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1044"
+			"plane" "(100.01 25 235) (100.01 25 240) (100.01 35 240)"
+			vertices_plus
+			{
+				"v" "100.01 25 235"
+				"v" "100.01 25 240"
+				"v" "100.01 35 240"
+				"v" "100.01 35 229"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1043"
+			"plane" "(90.01 25 235) (90.01 25 240) (100.01 25 240)"
+			vertices_plus
+			{
+				"v" "90.01 25 235"
+				"v" "90.01 25 240"
+				"v" "100.01 25 240"
+				"v" "100.01 25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1042"
+			"plane" "(100.01 35 229) (100.01 35 240) (90.01 35 240)"
+			vertices_plus
+			{
+				"v" "100.01 35 229"
+				"v" "100.01 35 240"
+				"v" "90.01 35 240"
+				"v" "90.01 35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1041"
+			"plane" "(90.01 35 229) (90.01 25 235) (100.01 25 235)"
+			vertices_plus
+			{
+				"v" "90.01 35 229"
+				"v" "90.01 25 235"
+				"v" "100.01 25 235"
+				"v" "100.01 35 229"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.857492 0.514496 -505.629] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "160"
+		side
+		{
+			"id" "1052"
+			"plane" "(100.01 25 240) (100.01 13 240) (90.01 13 240)"
+			vertices_plus
+			{
+				"v" "100.01 25 240"
+				"v" "100.01 13 240"
+				"v" "90.01 13 240"
+				"v" "90.01 25 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1051"
+			"plane" "(90.01 25 235) (90.01 25 240) (90.01 13 240)"
+			vertices_plus
+			{
+				"v" "90.01 25 235"
+				"v" "90.01 25 240"
+				"v" "90.01 13 240"
+				"v" "90.01 13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1050"
+			"plane" "(100.01 13 238) (100.01 13 240) (100.01 25 240)"
+			vertices_plus
+			{
+				"v" "100.01 13 238"
+				"v" "100.01 13 240"
+				"v" "100.01 25 240"
+				"v" "100.01 25 235"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1049"
+			"plane" "(90.01 13 238) (90.01 13 240) (100.01 13 240)"
+			vertices_plus
+			{
+				"v" "90.01 13 238"
+				"v" "90.01 13 240"
+				"v" "100.01 13 240"
+				"v" "100.01 13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1048"
+			"plane" "(100.01 25 235) (100.01 25 240) (90.01 25 240)"
+			vertices_plus
+			{
+				"v" "100.01 25 235"
+				"v" "100.01 25 240"
+				"v" "90.01 25 240"
+				"v" "90.01 25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1047"
+			"plane" "(90.01 25 235) (90.01 13 238) (100.01 13 238)"
+			vertices_plus
+			{
+				"v" "90.01 25 235"
+				"v" "90.01 13 238"
+				"v" "100.01 13 238"
+				"v" "100.01 25 235"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.970142 0.242536 -238.721] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "161"
+		side
+		{
+			"id" "1057"
+			"plane" "(100.01 13 240) (100.01 0 240) (90.01 0 240)"
+			vertices_plus
+			{
+				"v" "100.01 13 240"
+				"v" "100.01 0 240"
+				"v" "90.01 0 240"
+				"v" "90.01 13 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1056"
+			"plane" "(90.01 13 238) (90.01 13 240) (90.01 0 240)"
+			vertices_plus
+			{
+				"v" "90.01 13 238"
+				"v" "90.01 13 240"
+				"v" "90.01 0 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1055"
+			"plane" "(100.01 0 240) (100.01 13 240) (100.01 13 238)"
+			vertices_plus
+			{
+				"v" "100.01 0 240"
+				"v" "100.01 13 240"
+				"v" "100.01 13 238"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1054"
+			"plane" "(100.01 13 238) (100.01 13 240) (90.01 13 240)"
+			vertices_plus
+			{
+				"v" "100.01 13 238"
+				"v" "100.01 13 240"
+				"v" "90.01 13 240"
+				"v" "90.01 13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1053"
+			"plane" "(90.01 13 238) (90.01 0 240) (100.01 0 240)"
+			vertices_plus
+			{
+				"v" "90.01 13 238"
+				"v" "90.01 0 240"
+				"v" "100.01 0 240"
+				"v" "100.01 13 238"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.988371 0.152057 -151.645] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "162"
+		side
+		{
+			"id" "1062"
+			"plane" "(100.01 0 240) (100.01 -13 240) (90.01 -13 240)"
+			vertices_plus
+			{
+				"v" "100.01 0 240"
+				"v" "100.01 -13 240"
+				"v" "90.01 -13 240"
+				"v" "90.01 0 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1061"
+			"plane" "(90.01 0 240) (90.01 -13 240) (90.01 -13 238)"
+			vertices_plus
+			{
+				"v" "90.01 0 240"
+				"v" "90.01 -13 240"
+				"v" "90.01 -13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1060"
+			"plane" "(100.01 -13 238) (100.01 -13 240) (100.01 0 240)"
+			vertices_plus
+			{
+				"v" "100.01 -13 238"
+				"v" "100.01 -13 240"
+				"v" "100.01 0 240"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1059"
+			"plane" "(90.01 -13 238) (90.01 -13 240) (100.01 -13 240)"
+			vertices_plus
+			{
+				"v" "90.01 -13 238"
+				"v" "90.01 -13 240"
+				"v" "100.01 -13 240"
+				"v" "100.01 -13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1058"
+			"plane" "(100.01 -13 238) (100.01 0 240) (90.01 0 240)"
+			vertices_plus
+			{
+				"v" "100.01 -13 238"
+				"v" "100.01 0 240"
+				"v" "90.01 0 240"
+				"v" "90.01 -13 238"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.988372 -0.152055 140.317] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "163"
+		side
+		{
+			"id" "1068"
+			"plane" "(100.01 -13 240) (100.01 -25 240) (90.01 -25 240)"
+			vertices_plus
+			{
+				"v" "100.01 -13 240"
+				"v" "100.01 -25 240"
+				"v" "90.01 -25 240"
+				"v" "90.01 -13 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1067"
+			"plane" "(90.01 -13 238) (90.01 -13 240) (90.01 -25 240)"
+			vertices_plus
+			{
+				"v" "90.01 -13 238"
+				"v" "90.01 -13 240"
+				"v" "90.01 -25 240"
+				"v" "90.01 -25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1066"
+			"plane" "(100.01 -25 235) (100.01 -25 240) (100.01 -13 240)"
+			vertices_plus
+			{
+				"v" "100.01 -25 235"
+				"v" "100.01 -25 240"
+				"v" "100.01 -13 240"
+				"v" "100.01 -13 238"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1065"
+			"plane" "(100.01 -13 238) (100.01 -13 240) (90.01 -13 240)"
+			vertices_plus
+			{
+				"v" "100.01 -13 238"
+				"v" "100.01 -13 240"
+				"v" "90.01 -13 240"
+				"v" "90.01 -13 238"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1064"
+			"plane" "(90.01 -25 235) (90.01 -25 240) (100.01 -25 240)"
+			vertices_plus
+			{
+				"v" "90.01 -25 235"
+				"v" "90.01 -25 240"
+				"v" "100.01 -25 240"
+				"v" "100.01 -25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1063"
+			"plane" "(100.01 -25 235) (100.01 -13 238) (90.01 -13 238)"
+			vertices_plus
+			{
+				"v" "100.01 -25 235"
+				"v" "100.01 -13 238"
+				"v" "90.01 -13 238"
+				"v" "90.01 -25 235"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.970142 -0.242535 227.393] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "164"
+		side
+		{
+			"id" "1074"
+			"plane" "(100.01 -25 240) (100.01 -35 240) (90.01 -35 240)"
+			vertices_plus
+			{
+				"v" "100.01 -25 240"
+				"v" "100.01 -35 240"
+				"v" "90.01 -35 240"
+				"v" "90.01 -25 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1073"
+			"plane" "(90.01 -25 235) (90.01 -25 240) (90.01 -35 240)"
+			vertices_plus
+			{
+				"v" "90.01 -25 235"
+				"v" "90.01 -25 240"
+				"v" "90.01 -35 240"
+				"v" "90.01 -35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1072"
+			"plane" "(100.01 -35 229) (100.01 -35 240) (100.01 -25 240)"
+			vertices_plus
+			{
+				"v" "100.01 -35 229"
+				"v" "100.01 -35 240"
+				"v" "100.01 -25 240"
+				"v" "100.01 -25 235"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1071"
+			"plane" "(100.01 -25 235) (100.01 -25 240) (90.01 -25 240)"
+			vertices_plus
+			{
+				"v" "100.01 -25 235"
+				"v" "100.01 -25 240"
+				"v" "90.01 -25 240"
+				"v" "90.01 -25 235"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1070"
+			"plane" "(90.01 -35 229) (90.01 -35 240) (100.01 -35 240)"
+			vertices_plus
+			{
+				"v" "90.01 -35 229"
+				"v" "90.01 -35 240"
+				"v" "100.01 -35 240"
+				"v" "100.01 -35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1069"
+			"plane" "(100.01 -35 229) (100.01 -25 235) (90.01 -25 235)"
+			vertices_plus
+			{
+				"v" "100.01 -35 229"
+				"v" "100.01 -25 235"
+				"v" "90.01 -25 235"
+				"v" "90.01 -35 229"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.857493 -0.514495 494.31] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "165"
+		side
+		{
+			"id" "1080"
+			"plane" "(100.01 -35 240) (100.01 -43 240) (90.01 -43 240)"
+			vertices_plus
+			{
+				"v" "100.01 -35 240"
+				"v" "100.01 -43 240"
+				"v" "90.01 -43 240"
+				"v" "90.01 -35 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1079"
+			"plane" "(90.01 -35 229) (90.01 -35 240) (90.01 -43 240)"
+			vertices_plus
+			{
+				"v" "90.01 -35 229"
+				"v" "90.01 -35 240"
+				"v" "90.01 -43 240"
+				"v" "90.01 -43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1078"
+			"plane" "(100.01 -43 219) (100.01 -43 240) (100.01 -35 240)"
+			vertices_plus
+			{
+				"v" "100.01 -43 219"
+				"v" "100.01 -43 240"
+				"v" "100.01 -35 240"
+				"v" "100.01 -35 229"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1077"
+			"plane" "(100.01 -35 229) (100.01 -35 240) (90.01 -35 240)"
+			vertices_plus
+			{
+				"v" "100.01 -35 229"
+				"v" "100.01 -35 240"
+				"v" "90.01 -35 240"
+				"v" "90.01 -35 229"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1076"
+			"plane" "(90.01 -43 219) (90.01 -43 240) (100.01 -43 240)"
+			vertices_plus
+			{
+				"v" "90.01 -43 219"
+				"v" "90.01 -43 240"
+				"v" "100.01 -43 240"
+				"v" "100.01 -43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1075"
+			"plane" "(100.01 -43 219) (100.01 -35 229) (90.01 -35 229)"
+			vertices_plus
+			{
+				"v" "100.01 -43 219"
+				"v" "100.01 -35 229"
+				"v" "90.01 -35 229"
+				"v" "90.01 -43 219"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.624695 -0.780868 258.901] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "166"
+		side
+		{
+			"id" "1086"
+			"plane" "(100.01 -43 240) (100.01 -48 240) (90.01 -48 240)"
+			vertices_plus
+			{
+				"v" "100.01 -43 240"
+				"v" "100.01 -48 240"
+				"v" "90.01 -48 240"
+				"v" "90.01 -43 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1085"
+			"plane" "(90.01 -43 219) (90.01 -43 240) (90.01 -48 240)"
+			vertices_plus
+			{
+				"v" "90.01 -43 219"
+				"v" "90.01 -43 240"
+				"v" "90.01 -48 240"
+				"v" "90.01 -48 210"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1084"
+			"plane" "(100.01 -48 210) (100.01 -48 240) (100.01 -43 240)"
+			vertices_plus
+			{
+				"v" "100.01 -48 210"
+				"v" "100.01 -48 240"
+				"v" "100.01 -43 240"
+				"v" "100.01 -43 219"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1083"
+			"plane" "(100.01 -43 219) (100.01 -43 240) (90.01 -43 240)"
+			vertices_plus
+			{
+				"v" "100.01 -43 219"
+				"v" "100.01 -43 240"
+				"v" "90.01 -43 240"
+				"v" "90.01 -43 219"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1082"
+			"plane" "(90.01 -48 210) (90.01 -48 240) (100.01 -48 240)"
+			vertices_plus
+			{
+				"v" "90.01 -48 210"
+				"v" "90.01 -48 240"
+				"v" "100.01 -48 240"
+				"v" "100.01 -48 210"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1081"
+			"plane" "(100.01 -48 210) (100.01 -43 219) (90.01 -43 219)"
+			vertices_plus
+			{
+				"v" "100.01 -48 210"
+				"v" "100.01 -43 219"
+				"v" "90.01 -43 219"
+				"v" "90.01 -48 210"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.485643 -0.874157 364.548] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "167"
+		side
+		{
+			"id" "1092"
+			"plane" "(100.01 -48 240) (100.01 -50 240) (90.01 -50 240)"
+			vertices_plus
+			{
+				"v" "100.01 -48 240"
+				"v" "100.01 -50 240"
+				"v" "90.01 -50 240"
+				"v" "90.01 -48 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 8.0332] 0.25"
+			"vaxis" "[1 0 0 -4.04785] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1091"
+			"plane" "(90.01 -50 199.977) (90.01 -50 240) (100.01 -50 240)"
+			vertices_plus
+			{
+				"v" "90.01 -50 199.977"
+				"v" "90.01 -50 240"
+				"v" "100.01 -50 240"
+				"v" "100.01 -50 199.977"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1090"
+			"plane" "(90.01 -48 209.973) (90.01 -48 240) (90.01 -50 240)"
+			vertices_plus
+			{
+				"v" "90.01 -48 209.973"
+				"v" "90.01 -48 240"
+				"v" "90.01 -50 240"
+				"v" "90.01 -50 199.977"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -25.4824] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1089"
+			"plane" "(100.01 -50 199.977) (100.01 -50 240) (100.01 -48 240)"
+			vertices_plus
+			{
+				"v" "100.01 -50 199.977"
+				"v" "100.01 -50 240"
+				"v" "100.01 -48 240"
+				"v" "100.01 -48 209.976"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1088"
+			"plane" "(100.01 -48 209.973) (100.01 -48 240) (90.01 -48 240)"
+			vertices_plus
+			{
+				"v" "100.01 -48 209.973"
+				"v" "100.01 -48 240"
+				"v" "90.01 -48 240"
+				"v" "90.01 -48 209.976"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 4.04785] 0.25"
+			"vaxis" "[0 0 -1 -4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1087"
+			"plane" "(90.01 -50 199.967) (100.01 -50 199.967) (100.01 -48 209.967)"
+			vertices_plus
+			{
+				"v" "90.01 -50 199.967"
+				"v" "100.01 -50 199.967"
+				"v" "100.01 -48 209.967"
+				"v" "90.01 -48 209.967"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 -0.196116 -0.980581 -2.46204] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 138 119"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "0 138 119"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[500 2000]"
+	}
+}
+entity
+{
+	"id" "168"
+	"classname" "func_detail"
+	solid
+	{
+		"id" "169"
+		side
+		{
+			"id" "1096"
+			"plane" "(0.0100098 0 350) (100.01 0 250) (100.01 -100 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "100.01 0 250"
+				"v" "100.01 -100 250"
+			}
+			"material" "LS/LS_OLDWOODROOF"
+			"uaxis" "[-0 1 0 226.313] 0.35"
+			"vaxis" "[0 0 -1 202.285] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1095"
+			"plane" "(100.01 -100 250) (100.01 0 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "100.01 -100 250"
+				"v" "100.01 0 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1094"
+			"plane" "(0.0100098 0 250) (100.01 0 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "100.01 0 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1093"
+			"plane" "(0.0100098 0 350) (100.01 -100 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "100.01 -100 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 168 137"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "170"
+		side
+		{
+			"id" "1100"
+			"plane" "(100.01 100 250) (100.01 0 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "100.01 100 250"
+				"v" "100.01 0 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "LS/LS_OLDWOODROOF"
+			"uaxis" "[-0 1 0 226.313] 0.35"
+			"vaxis" "[0 0 -1 202.285] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1099"
+			"plane" "(0.0100098 0 250) (100.01 0 250) (100.01 100 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "100.01 0 250"
+				"v" "100.01 100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1098"
+			"plane" "(0.0100098 0 350) (100.01 0 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "100.01 0 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1097"
+			"plane" "(0.0100098 0 250) (100.01 100 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "100.01 100 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 168 137"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "171"
+		side
+		{
+			"id" "1105"
+			"plane" "(0.0100098 100 350) (100.01 100 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 100 350"
+				"v" "100.01 100 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "LS/LS_OLDWOODROOF"
+			"uaxis" "[-0 1 0 226.313] 0.35"
+			"vaxis" "[0 0 -1 202.285] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1104"
+			"plane" "(100.01 100 250) (0.0100098 100 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "100.01 100 250"
+				"v" "0.0100098 100 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1103"
+			"plane" "(0.0100098 100 250) (100.01 100 250) (0.0100098 100 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 100 250"
+				"v" "100.01 100 250"
+				"v" "0.0100098 100 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1102"
+			"plane" "(0.0100098 0 250) (0.0100098 100 250) (0.0100098 100 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "0.0100098 100 250"
+				"v" "0.0100098 100 350"
+				"v" "0.0100098 0 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1101"
+			"plane" "(0.0100098 0 350) (100.01 100 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "100.01 100 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 168 137"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "172"
+		side
+		{
+			"id" "1110"
+			"plane" "(-99.99 100 250) (0.0100098 100 350) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "-99.99 100 250"
+				"v" "0.0100098 100 350"
+				"v" "0.0100098 0 350"
+			}
+			"material" "LS/LS_OLDWOODROOF"
+			"uaxis" "[-0 1 0 0.0236835] 0.35"
+			"vaxis" "[0 0 -1 202.285] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1109"
+			"plane" "(-99.99 100 250) (0.0100098 0 250) (0.0100098 100 250)"
+			vertices_plus
+			{
+				"v" "-99.99 100 250"
+				"v" "0.0100098 0 250"
+				"v" "0.0100098 100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1108"
+			"plane" "(0.0100098 100 350) (-99.99 100 250) (0.0100098 100 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 100 350"
+				"v" "-99.99 100 250"
+				"v" "0.0100098 100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1107"
+			"plane" "(0.0100098 100 250) (0.0100098 0 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 100 250"
+				"v" "0.0100098 0 250"
+				"v" "0.0100098 0 350"
+				"v" "0.0100098 100 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1106"
+			"plane" "(0.0100098 0 250) (-99.99 100 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "-99.99 100 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 168 137"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "173"
+		side
+		{
+			"id" "1114"
+			"plane" "(0.0100098 0 350) (-99.99 0 250) (-99.99 100 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "-99.99 0 250"
+				"v" "-99.99 100 250"
+			}
+			"material" "LS/LS_OLDWOODROOF"
+			"uaxis" "[-0 1 0 0.0236835] 0.35"
+			"vaxis" "[0 0 -1 202.285] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1113"
+			"plane" "(-100 100 250) (-99.99 0 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "-100 100 250"
+				"v" "-99.99 0 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1112"
+			"plane" "(0.0100098 0 250) (-99.99 0 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "-99.99 0 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1111"
+			"plane" "(0.0100098 0 350) (-99.99 100 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "-99.99 100 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 168 137"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "174"
+		side
+		{
+			"id" "1118"
+			"plane" "(-99.99 -100 250) (-99.99 0 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "-99.99 -100 250"
+				"v" "-99.99 0 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "LS/LS_OLDWOODROOF"
+			"uaxis" "[-0 1 0 0.0236835] 0.35"
+			"vaxis" "[0 0 -1 202.285] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1117"
+			"plane" "(-99.99 0 250) (-100 -100 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "-99.99 0 250"
+				"v" "-100 -100 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1116"
+			"plane" "(0.0100098 0 350) (-99.99 0 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "-99.99 0 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1115"
+			"plane" "(0.0100098 0 250) (-99.99 -100 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "-99.99 -100 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 168 137"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "175"
+		side
+		{
+			"id" "1122"
+			"plane" "(0.0100098 0 350) (0.0100098 -100 250) (-99.99 -100 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "0.0100098 -100 250"
+				"v" "-99.99 -100 250"
+			}
+			"material" "LS/LS_OLDWOODROOF"
+			"uaxis" "[-1 -0 0 -226.249] 0.35"
+			"vaxis" "[0 0 -1 202.285] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1121"
+			"plane" "(-99.99 -100 250) (0.0100098 -100 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "-99.99 -100 250"
+				"v" "0.0100098 -100 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1120"
+			"plane" "(0.0100098 0 250) (0.0100098 -100 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "0.0100098 -100 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1119"
+			"plane" "(0.0100098 0 350) (-99.99 -100 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "-99.99 -100 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 168 137"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "176"
+		side
+		{
+			"id" "1126"
+			"plane" "(100.01 -100 250) (0.0100098 -100 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "100.01 -100 250"
+				"v" "0.0100098 -100 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "LS/LS_OLDWOODROOF"
+			"uaxis" "[-1 -0 0 -226.249] 0.35"
+			"vaxis" "[0 0 -1 202.285] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1125"
+			"plane" "(0.0100098 0 250) (0.0100098 -100 250) (100.01 -100 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "0.0100098 -100 250"
+				"v" "100.01 -100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1124"
+			"plane" "(0.0100098 0 350) (0.0100098 -100 250) (0.0100098 0 250)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 350"
+				"v" "0.0100098 -100 250"
+				"v" "0.0100098 0 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1123"
+			"plane" "(0.0100098 0 250) (100.01 -100 250) (0.0100098 0 350)"
+			vertices_plus
+			{
+				"v" "0.0100098 0 250"
+				"v" "100.01 -100 250"
+				"v" "0.0100098 0 350"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 168 137"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "0 168 137"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[1000 7000]"
+	}
+}
+entity
+{
+	"id" "177"
+	"classname" "func_detail"
+	solid
+	{
+		"id" "178"
+		side
+		{
+			"id" "1132"
+			"plane" "(90.01 50 250) (90.01 -50 250) (50.01 -50 250)"
+			vertices_plus
+			{
+				"v" "90.01 50 250"
+				"v" "90.01 -50 250"
+				"v" "50.01 -50 250"
+				"v" "50.01 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1131"
+			"plane" "(50.01 50 0) (50.01 -50 0) (90.01 -50 0)"
+			vertices_plus
+			{
+				"v" "50.01 50 0"
+				"v" "50.01 -50 0"
+				"v" "90.01 -50 0"
+				"v" "90.01 50 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1130"
+			"plane" "(90.01 50 0) (90.01 -50 0) (90.01 -50 250)"
+			vertices_plus
+			{
+				"v" "90.01 50 0"
+				"v" "90.01 -50 0"
+				"v" "90.01 -50 250"
+				"v" "90.01 50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 142.883] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1129"
+			"plane" "(50.01 -50 0) (50.01 50 0) (50.01 50 250)"
+			vertices_plus
+			{
+				"v" "50.01 -50 0"
+				"v" "50.01 50 0"
+				"v" "50.01 50 250"
+				"v" "50.01 -50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1128"
+			"plane" "(90.01 -50 0) (50.01 -50 0) (50.01 -50 250)"
+			vertices_plus
+			{
+				"v" "90.01 -50 0"
+				"v" "50.01 -50 0"
+				"v" "50.01 -50 250"
+				"v" "90.01 -50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1127"
+			"plane" "(50.01 50 0) (90.01 50 0) (90.01 50 250)"
+			vertices_plus
+			{
+				"v" "50.01 50 0"
+				"v" "90.01 50 0"
+				"v" "90.01 50 250"
+				"v" "50.01 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "179"
+		side
+		{
+			"id" "1138"
+			"plane" "(100.01 -50 250) (90.01 -50 250) (90.01 50 250)"
+			vertices_plus
+			{
+				"v" "100.01 -50 250"
+				"v" "90.01 -50 250"
+				"v" "90.01 50 250"
+				"v" "100.01 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1137"
+			"plane" "(90.01 -50 240) (100.01 -50 240) (100.01 50 240)"
+			vertices_plus
+			{
+				"v" "90.01 -50 240"
+				"v" "100.01 -50 240"
+				"v" "100.01 50 240"
+				"v" "90.01 50 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1136"
+			"plane" "(100.01 -50 240) (90.01 -50 240) (90.01 -50 250)"
+			vertices_plus
+			{
+				"v" "100.01 -50 240"
+				"v" "90.01 -50 240"
+				"v" "90.01 -50 250"
+				"v" "100.01 -50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1135"
+			"plane" "(90.01 50 240) (100.01 50 240) (100.01 50 250)"
+			vertices_plus
+			{
+				"v" "90.01 50 240"
+				"v" "100.01 50 240"
+				"v" "100.01 50 250"
+				"v" "90.01 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1134"
+			"plane" "(90.01 -50 240) (90.01 50 240) (90.01 50 250)"
+			vertices_plus
+			{
+				"v" "90.01 -50 240"
+				"v" "90.01 50 240"
+				"v" "90.01 50 250"
+				"v" "90.01 -50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1133"
+			"plane" "(100.01 50 240) (100.01 -50 240) (100.01 -50 250)"
+			vertices_plus
+			{
+				"v" "100.01 50 240"
+				"v" "100.01 -50 240"
+				"v" "100.01 -50 250"
+				"v" "100.01 50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "180"
+		side
+		{
+			"id" "1144"
+			"plane" "(50.01 50 250) (50.01 100 250) (100.01 100 250)"
+			vertices_plus
+			{
+				"v" "50.01 50 250"
+				"v" "50.01 100 250"
+				"v" "100.01 100 250"
+				"v" "100.01 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1143"
+			"plane" "(100.01 50 0) (100.01 100 0) (50.01 100 0)"
+			vertices_plus
+			{
+				"v" "100.01 50 0"
+				"v" "100.01 100 0"
+				"v" "50.01 100 0"
+				"v" "50.01 50 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1142"
+			"plane" "(50.01 100 0) (100.01 100 0) (100.01 100 250)"
+			vertices_plus
+			{
+				"v" "50.01 100 0"
+				"v" "100.01 100 0"
+				"v" "100.01 100 250"
+				"v" "50.01 100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -47.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1141"
+			"plane" "(100.01 100 0) (100.01 50 0) (100.01 50 250)"
+			vertices_plus
+			{
+				"v" "100.01 100 0"
+				"v" "100.01 50 0"
+				"v" "100.01 50 250"
+				"v" "100.01 100 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1140"
+			"plane" "(50.01 50 0) (50.01 100 0) (50.01 100 250)"
+			vertices_plus
+			{
+				"v" "50.01 50 0"
+				"v" "50.01 100 0"
+				"v" "50.01 100 250"
+				"v" "50.01 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1139"
+			"plane" "(100.01 50 0) (50.01 50 0) (50.01 50 250)"
+			vertices_plus
+			{
+				"v" "100.01 50 0"
+				"v" "50.01 50 0"
+				"v" "50.01 50 250"
+				"v" "100.01 50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 0 1 -103.563] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "181"
+		side
+		{
+			"id" "1150"
+			"plane" "(100.01 -50 250) (100.01 -100 250) (50.01 -100 250)"
+			vertices_plus
+			{
+				"v" "100.01 -50 250"
+				"v" "100.01 -100 250"
+				"v" "50.01 -100 250"
+				"v" "50.01 -50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1149"
+			"plane" "(50.01 -50 0) (50.01 -100 0) (100.01 -100 0)"
+			vertices_plus
+			{
+				"v" "50.01 -50 0"
+				"v" "50.01 -100 0"
+				"v" "100.01 -100 0"
+				"v" "100.01 -50 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1148"
+			"plane" "(100.01 -100 0) (50.01 -100 0) (50.01 -100 250)"
+			vertices_plus
+			{
+				"v" "100.01 -100 0"
+				"v" "50.01 -100 0"
+				"v" "50.01 -100 250"
+				"v" "100.01 -100 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1147"
+			"plane" "(100.01 -50 0) (100.01 -100 0) (100.01 -100 250)"
+			vertices_plus
+			{
+				"v" "100.01 -50 0"
+				"v" "100.01 -100 0"
+				"v" "100.01 -100 250"
+				"v" "100.01 -50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1146"
+			"plane" "(50.01 -100 0) (50.01 -50 0) (50.01 -50 250)"
+			vertices_plus
+			{
+				"v" "50.01 -100 0"
+				"v" "50.01 -50 0"
+				"v" "50.01 -50 250"
+				"v" "50.01 -100 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[0 0 1 -124.003] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1145"
+			"plane" "(50.01 -50 0) (100.01 -50 0) (100.01 -50 250)"
+			vertices_plus
+			{
+				"v" "50.01 -50 0"
+				"v" "100.01 -50 0"
+				"v" "100.01 -50 250"
+				"v" "50.01 -50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 0 -1 92.319] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "182"
+		side
+		{
+			"id" "1156"
+			"plane" "(50.01 -100 250) (-49.99 -100 250) (-49.99 -90 250)"
+			vertices_plus
+			{
+				"v" "50.01 -100 250"
+				"v" "-49.99 -100 250"
+				"v" "-49.99 -90 250"
+				"v" "50.01 -90 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1155"
+			"plane" "(-49.99 -100 240) (50.01 -100 240) (50.01 -90 240)"
+			vertices_plus
+			{
+				"v" "-49.99 -100 240"
+				"v" "50.01 -100 240"
+				"v" "50.01 -90 240"
+				"v" "-49.99 -90 240"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[-1 -0 0 -499.956] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1154"
+			"plane" "(50.01 -100 240) (-49.99 -100 240) (-49.99 -100 250)"
+			vertices_plus
+			{
+				"v" "50.01 -100 240"
+				"v" "-49.99 -100 240"
+				"v" "-49.99 -100 250"
+				"v" "50.01 -100 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[1 0 0 54.8285] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1153"
+			"plane" "(-49.99 -90 240) (50.01 -90 240) (50.01 -90 250)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 240"
+				"v" "50.01 -90 240"
+				"v" "50.01 -90 250"
+				"v" "-49.99 -90 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1152"
+			"plane" "(-49.99 -100 240) (-49.99 -90 240) (-49.99 -90 250)"
+			vertices_plus
+			{
+				"v" "-49.99 -100 240"
+				"v" "-49.99 -90 240"
+				"v" "-49.99 -90 250"
+				"v" "-49.99 -100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1151"
+			"plane" "(50.01 -90 240) (50.01 -100 240) (50.01 -100 250)"
+			vertices_plus
+			{
+				"v" "50.01 -90 240"
+				"v" "50.01 -100 240"
+				"v" "50.01 -100 250"
+				"v" "50.01 -90 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "183"
+		side
+		{
+			"id" "1162"
+			"plane" "(50.01 -95 240) (-49.99 -95 240) (-49.99 -90 240)"
+			vertices_plus
+			{
+				"v" "50.01 -95 240"
+				"v" "-49.99 -95 240"
+				"v" "-49.99 -90 240"
+				"v" "50.01 -90 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1161"
+			"plane" "(-49.99 -95 160) (50.01 -95 160) (50.01 -90 160)"
+			vertices_plus
+			{
+				"v" "-49.99 -95 160"
+				"v" "50.01 -95 160"
+				"v" "50.01 -90 160"
+				"v" "-49.99 -90 160"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1160"
+			"plane" "(50.01 -95 160) (-49.99 -95 160) (-49.99 -95 240)"
+			vertices_plus
+			{
+				"v" "50.01 -95 160"
+				"v" "-49.99 -95 160"
+				"v" "-49.99 -95 240"
+				"v" "50.01 -95 240"
+			}
+			"material" "DE_CHATEAU/TAPB"
+			"uaxis" "[-1 -0 0 -255.906] 0.195313"
+			"vaxis" "[0 0 -1 0] 0.15625"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1159"
+			"plane" "(-49.99 -90 160) (50.01 -90 160) (50.01 -90 240)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 160"
+				"v" "50.01 -90 160"
+				"v" "50.01 -90 240"
+				"v" "-49.99 -90 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1158"
+			"plane" "(-49.99 -95 160) (-49.99 -90 160) (-49.99 -90 240)"
+			vertices_plus
+			{
+				"v" "-49.99 -95 160"
+				"v" "-49.99 -90 160"
+				"v" "-49.99 -90 240"
+				"v" "-49.99 -95 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1157"
+			"plane" "(50.01 -90 160) (50.01 -95 160) (50.01 -95 240)"
+			vertices_plus
+			{
+				"v" "50.01 -90 160"
+				"v" "50.01 -95 160"
+				"v" "50.01 -95 240"
+				"v" "50.01 -90 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "184"
+		side
+		{
+			"id" "1168"
+			"plane" "(-49.99 -50 250) (-49.99 -100 250) (-99.99 -100 250)"
+			vertices_plus
+			{
+				"v" "-49.99 -50 250"
+				"v" "-49.99 -100 250"
+				"v" "-99.99 -100 250"
+				"v" "-99.99 -50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1167"
+			"plane" "(-99.99 -50 0) (-99.99 -100 0) (-49.99 -100 0)"
+			vertices_plus
+			{
+				"v" "-99.99 -50 0"
+				"v" "-99.99 -100 0"
+				"v" "-49.99 -100 0"
+				"v" "-49.99 -50 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1166"
+			"plane" "(-49.99 -100 0) (-99.99 -100 0) (-99.99 -100 250)"
+			vertices_plus
+			{
+				"v" "-49.99 -100 0"
+				"v" "-99.99 -100 0"
+				"v" "-99.99 -100 250"
+				"v" "-49.99 -100 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1165"
+			"plane" "(-99.99 -100 0) (-99.99 -50 0) (-99.99 -50 250)"
+			vertices_plus
+			{
+				"v" "-99.99 -100 0"
+				"v" "-99.99 -50 0"
+				"v" "-99.99 -50 250"
+				"v" "-99.99 -100 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1164"
+			"plane" "(-49.99 -50 0) (-49.99 -100 0) (-49.99 -100 250)"
+			vertices_plus
+			{
+				"v" "-49.99 -50 0"
+				"v" "-49.99 -100 0"
+				"v" "-49.99 -100 250"
+				"v" "-49.99 -50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[0 0 -1 244] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1163"
+			"plane" "(-99.99 -50 0) (-49.99 -50 0) (-49.99 -50 250)"
+			vertices_plus
+			{
+				"v" "-99.99 -50 0"
+				"v" "-49.99 -50 0"
+				"v" "-49.99 -50 250"
+				"v" "-99.99 -50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 0 -1 92.319] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "185"
+		side
+		{
+			"id" "1174"
+			"plane" "(-49.99 -90 0) (50.01 -90 0) (50.01 100 0)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 0"
+				"v" "50.01 -90 0"
+				"v" "50.01 100 0"
+				"v" "-49.99 100 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1173"
+			"plane" "(50.01 -90 150) (50.01 -90 0) (-49.99 -90 0)"
+			vertices_plus
+			{
+				"v" "50.01 -90 150"
+				"v" "50.01 -90 0"
+				"v" "-49.99 -90 0"
+				"v" "-49.99 -90 150"
+			}
+			"material" "LS/LS_MASSIVEDOOR_FIX"
+			"uaxis" "[-1 -0 0 -255.963] 0.335"
+			"vaxis" "[0 0 -1 0] 0.31"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1172"
+			"plane" "(-49.99 100 150) (-49.99 100 0) (50.01 100 0)"
+			vertices_plus
+			{
+				"v" "-49.99 100 150"
+				"v" "-49.99 100 0"
+				"v" "50.01 100 0"
+				"v" "50.01 100 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -47.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1171"
+			"plane" "(-49.99 -90 150) (-49.99 -90 0) (-49.99 100 0)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 150"
+				"v" "-49.99 -90 0"
+				"v" "-49.99 100 0"
+				"v" "-49.99 100 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1170"
+			"plane" "(50.01 100 150) (50.01 100 0) (50.01 -90 0)"
+			vertices_plus
+			{
+				"v" "50.01 100 150"
+				"v" "50.01 100 0"
+				"v" "50.01 -90 0"
+				"v" "50.01 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1169"
+			"plane" "(50.01 -90 150) (-49.99 -90 150) (-49.99 100 150)"
+			vertices_plus
+			{
+				"v" "50.01 -90 150"
+				"v" "-49.99 -90 150"
+				"v" "-49.99 100 150"
+				"v" "50.01 100 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "186"
+		side
+		{
+			"id" "1180"
+			"plane" "(50.01 -100 24) (-49.99 -100 24) (-49.99 -90 24)"
+			vertices_plus
+			{
+				"v" "50.01 -100 24"
+				"v" "-49.99 -100 24"
+				"v" "-49.99 -90 24"
+				"v" "50.01 -90 24"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[1 0 0 283.952] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1179"
+			"plane" "(-49.99 -100 0) (50.01 -100 0) (50.01 -90 0)"
+			vertices_plus
+			{
+				"v" "-49.99 -100 0"
+				"v" "50.01 -100 0"
+				"v" "50.01 -90 0"
+				"v" "-49.99 -90 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16.0332] 0.25"
+			"vaxis" "[1 0 0 -0.0478516] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1178"
+			"plane" "(50.01 -100 0) (-49.99 -100 0) (-49.99 -100 24)"
+			vertices_plus
+			{
+				"v" "50.01 -100 0"
+				"v" "-49.99 -100 0"
+				"v" "-49.99 -100 24"
+				"v" "50.01 -100 24"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1177"
+			"plane" "(-49.99 -90 0) (50.01 -90 0) (50.01 -90 24)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 0"
+				"v" "50.01 -90 0"
+				"v" "50.01 -90 24"
+				"v" "-49.99 -90 24"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1176"
+			"plane" "(-49.99 -100 0) (-49.99 -90 0) (-49.99 -90 24)"
+			vertices_plus
+			{
+				"v" "-49.99 -100 0"
+				"v" "-49.99 -90 0"
+				"v" "-49.99 -90 24"
+				"v" "-49.99 -100 24"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1175"
+			"plane" "(50.01 -90 0) (50.01 -100 0) (50.01 -100 24)"
+			vertices_plus
+			{
+				"v" "50.01 -90 0"
+				"v" "50.01 -100 0"
+				"v" "50.01 -100 24"
+				"v" "50.01 -90 24"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "187"
+		side
+		{
+			"id" "1186"
+			"plane" "(-49.99 50 250) (-49.99 -50 250) (-89.99 -50 250)"
+			vertices_plus
+			{
+				"v" "-49.99 50 250"
+				"v" "-49.99 -50 250"
+				"v" "-89.99 -50 250"
+				"v" "-89.99 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1185"
+			"plane" "(-89.99 50 0) (-89.99 -50 0) (-49.99 -50 0)"
+			vertices_plus
+			{
+				"v" "-89.99 50 0"
+				"v" "-89.99 -50 0"
+				"v" "-49.99 -50 0"
+				"v" "-49.99 50 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1184"
+			"plane" "(-89.99 -50 0) (-89.99 50 0) (-89.99 50 250)"
+			vertices_plus
+			{
+				"v" "-89.99 -50 0"
+				"v" "-89.99 50 0"
+				"v" "-89.99 50 250"
+				"v" "-89.99 -50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 142.883] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1183"
+			"plane" "(-49.99 50 0) (-49.99 -50 0) (-49.99 -50 250)"
+			vertices_plus
+			{
+				"v" "-49.99 50 0"
+				"v" "-49.99 -50 0"
+				"v" "-49.99 -50 250"
+				"v" "-49.99 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1182"
+			"plane" "(-49.99 -50 0) (-89.99 -50 0) (-89.99 -50 250)"
+			vertices_plus
+			{
+				"v" "-49.99 -50 0"
+				"v" "-89.99 -50 0"
+				"v" "-89.99 -50 250"
+				"v" "-49.99 -50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1181"
+			"plane" "(-89.99 50 0) (-49.99 50 0) (-49.99 50 250)"
+			vertices_plus
+			{
+				"v" "-89.99 50 0"
+				"v" "-49.99 50 0"
+				"v" "-49.99 50 250"
+				"v" "-89.99 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "188"
+		side
+		{
+			"id" "1192"
+			"plane" "(-99.99 50 250) (-99.99 100 250) (-49.99 100 250)"
+			vertices_plus
+			{
+				"v" "-99.99 50 250"
+				"v" "-99.99 100 250"
+				"v" "-49.99 100 250"
+				"v" "-49.99 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1191"
+			"plane" "(-49.99 50 0) (-49.99 100 0) (-99.99 100 0)"
+			vertices_plus
+			{
+				"v" "-49.99 50 0"
+				"v" "-49.99 100 0"
+				"v" "-99.99 100 0"
+				"v" "-99.99 50 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1190"
+			"plane" "(-99.99 100 0) (-49.99 100 0) (-49.99 100 250)"
+			vertices_plus
+			{
+				"v" "-99.99 100 0"
+				"v" "-49.99 100 0"
+				"v" "-49.99 100 250"
+				"v" "-99.99 100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -47.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1189"
+			"plane" "(-99.99 50 0) (-99.99 100 0) (-99.99 100 250)"
+			vertices_plus
+			{
+				"v" "-99.99 50 0"
+				"v" "-99.99 100 0"
+				"v" "-99.99 100 250"
+				"v" "-99.99 50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1188"
+			"plane" "(-49.99 100 0) (-49.99 50 0) (-49.99 50 250)"
+			vertices_plus
+			{
+				"v" "-49.99 100 0"
+				"v" "-49.99 50 0"
+				"v" "-49.99 50 250"
+				"v" "-49.99 100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1187"
+			"plane" "(-49.99 50 0) (-99.99 50 0) (-99.99 50 250)"
+			vertices_plus
+			{
+				"v" "-49.99 50 0"
+				"v" "-99.99 50 0"
+				"v" "-99.99 50 250"
+				"v" "-49.99 50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-1 -0 0 -387.952] 0.25"
+			"vaxis" "[0 0 1 -23.547] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "189"
+		side
+		{
+			"id" "1198"
+			"plane" "(-89.99 -50 250) (-99.99 -50 250) (-99.99 50 250)"
+			vertices_plus
+			{
+				"v" "-89.99 -50 250"
+				"v" "-99.99 -50 250"
+				"v" "-99.99 50 250"
+				"v" "-89.99 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1197"
+			"plane" "(-99.99 -50 240) (-89.99 -50 240) (-89.99 50 240)"
+			vertices_plus
+			{
+				"v" "-99.99 -50 240"
+				"v" "-89.99 -50 240"
+				"v" "-89.99 50 240"
+				"v" "-99.99 50 240"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1196"
+			"plane" "(-89.99 -50 240) (-99.99 -50 240) (-99.99 -50 250)"
+			vertices_plus
+			{
+				"v" "-89.99 -50 240"
+				"v" "-99.99 -50 240"
+				"v" "-99.99 -50 250"
+				"v" "-89.99 -50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1195"
+			"plane" "(-99.99 50 240) (-89.99 50 240) (-89.99 50 250)"
+			vertices_plus
+			{
+				"v" "-99.99 50 240"
+				"v" "-89.99 50 240"
+				"v" "-89.99 50 250"
+				"v" "-99.99 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1194"
+			"plane" "(-99.99 -50 240) (-99.99 50 240) (-99.99 50 250)"
+			vertices_plus
+			{
+				"v" "-99.99 -50 240"
+				"v" "-99.99 50 240"
+				"v" "-99.99 50 250"
+				"v" "-99.99 -50 250"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-0 1 0 114.313] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1193"
+			"plane" "(-89.99 50 240) (-89.99 -50 240) (-89.99 -50 250)"
+			vertices_plus
+			{
+				"v" "-89.99 50 240"
+				"v" "-89.99 -50 240"
+				"v" "-89.99 -50 250"
+				"v" "-89.99 50 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "190"
+		side
+		{
+			"id" "1204"
+			"plane" "(50.01 -90 250) (-49.99 -90 250) (-49.99 100 250)"
+			vertices_plus
+			{
+				"v" "50.01 -90 250"
+				"v" "-49.99 -90 250"
+				"v" "-49.99 100 250"
+				"v" "50.01 100 250"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 4.0332] 0.25"
+			"vaxis" "[1 0 0 47.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1203"
+			"plane" "(-49.99 -90 150) (-49.99 -90 250) (50.01 -90 250)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 150"
+				"v" "-49.99 -90 250"
+				"v" "50.01 -90 250"
+				"v" "50.01 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 8.04785] 0.25"
+			"vaxis" "[0 0 1 -11.9969] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1202"
+			"plane" "(50.01 100 150) (50.01 100 250) (-49.99 100 250)"
+			vertices_plus
+			{
+				"v" "50.01 100 150"
+				"v" "50.01 100 250"
+				"v" "-49.99 100 250"
+				"v" "-49.99 100 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -47.9521] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1201"
+			"plane" "(-49.99 100 150) (-49.99 100 250) (-49.99 -90 250)"
+			vertices_plus
+			{
+				"v" "-49.99 100 150"
+				"v" "-49.99 100 250"
+				"v" "-49.99 -90 250"
+				"v" "-49.99 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1200"
+			"plane" "(50.01 -90 150) (50.01 -90 250) (50.01 100 250)"
+			vertices_plus
+			{
+				"v" "50.01 -90 150"
+				"v" "50.01 -90 250"
+				"v" "50.01 100 250"
+				"v" "50.01 100 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1199"
+			"plane" "(-49.99 -90 150) (50.01 -90 150) (50.01 100 150)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 150"
+				"v" "50.01 -90 150"
+				"v" "50.01 100 150"
+				"v" "-49.99 100 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[1 0 0 35.9521] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "191"
+		side
+		{
+			"id" "1210"
+			"plane" "(50.01 -100 160) (-49.99 -100 160) (-49.99 -90 160)"
+			vertices_plus
+			{
+				"v" "50.01 -100 160"
+				"v" "-49.99 -100 160"
+				"v" "-49.99 -90 160"
+				"v" "50.01 -90 160"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALLTRIM"
+			"uaxis" "[-0 1 0 44.0332] 0.25"
+			"vaxis" "[1 0 0 315.952] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1209"
+			"plane" "(-49.99 -100 150) (50.01 -100 150) (50.01 -90 150)"
+			vertices_plus
+			{
+				"v" "-49.99 -100 150"
+				"v" "50.01 -100 150"
+				"v" "50.01 -90 150"
+				"v" "-49.99 -90 150"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16.0332] 0.25"
+			"vaxis" "[1 0 0 -0.0478516] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1208"
+			"plane" "(50.01 -100 150) (-49.99 -100 150) (-49.99 -100 160)"
+			vertices_plus
+			{
+				"v" "50.01 -100 150"
+				"v" "-49.99 -100 150"
+				"v" "-49.99 -100 160"
+				"v" "50.01 -100 160"
+			}
+			"material" "CATACOMBS/TX_CATACOMBS_STONEWALL"
+			"uaxis" "[-1 -0 0 -457.105] 0.35"
+			"vaxis" "[0 0 -1 0] 0.35"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1207"
+			"plane" "(-49.99 -90 150) (50.01 -90 150) (50.01 -90 160)"
+			vertices_plus
+			{
+				"v" "-49.99 -90 150"
+				"v" "50.01 -90 150"
+				"v" "50.01 -90 160"
+				"v" "-49.99 -90 160"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -35.9521] 0.25"
+			"vaxis" "[0 0 -1 28] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1206"
+			"plane" "(-49.99 -100 150) (-49.99 -90 150) (-49.99 -90 160)"
+			vertices_plus
+			{
+				"v" "-49.99 -100 150"
+				"v" "-49.99 -90 150"
+				"v" "-49.99 -90 160"
+				"v" "-49.99 -100 160"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 28] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "1205"
+			"plane" "(50.01 -90 150) (50.01 -100 150) (50.01 -100 160)"
+			vertices_plus
+			{
+				"v" "50.01 -90 150"
+				"v" "50.01 -100 150"
+				"v" "50.01 -100 160"
+				"v" "50.01 -90 160"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 -31.9668] 0.25"
+			"vaxis" "[0 0 -1 28] 0.25"
+			"rotation" "0"
+			"lightmapscale" "24"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 214 183"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "0 214 183"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[1000 9500]"
+	}
+}
+cameras
+{
+	"activecamera" "0"
+	camera
+	{
+		"position" "[-241.084 -257.722 -25]"
+		"look" "[3721.36 6209.02 2641.53]"
+	}
+}
+cordons
+{
+	"active" "0"
+}
